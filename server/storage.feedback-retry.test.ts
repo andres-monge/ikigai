@@ -14,7 +14,7 @@ describe('durable feedback delivery retry admission through HTTP', () => {
     const now = new Date('2032-01-01T12:00:00Z');
     const storage = new FeedbackStorage(database, () => now);
     const row = await storage.save({ userId: randomUUID(), replyEmail: 'fictional@example.test', submissionId: randomUUID(), text: 'Fictional reconciliation', page: 'chat', buildVersion: 'fixture' });
-    const claim = await storage.claim(row.id, { from: 'feedback@example.test', to: 'andresmongeliano@gmail.com', reply_to: 'fictional@example.test', subject: 'Nami feedback', text: row.text });
+    const claim = await storage.claim(row.id, { from: 'feedback@example.test', to: 'andres.monge.liano@gmail.com', reply_to: 'fictional@example.test', subject: 'Nami feedback', text: row.text });
     await expect(storage.reconcile(row.id, 'verified-provider-id')).rejects.toMatchObject({ status: 409 });
     await storage.settle(row.id, claim!.token, 'uncertain');
     expect(await storage.claim(row.id, claim!.row.envelope!)).toBeUndefined();
@@ -64,7 +64,7 @@ describe('durable feedback delivery retry admission through HTTP', () => {
     expect(transport).toHaveBeenCalledTimes(2);
     expect(transport.mock.calls[1][1].body).toBe(transport.mock.calls[0][1].body);
     expect(transport.mock.calls[1][1].headers['Idempotency-Key']).toBe(transport.mock.calls[0][1].headers['Idempotency-Key']);
-    expect(JSON.parse(transport.mock.calls[1][1].body)).toMatchObject({ from: 'feedback@example.test', reply_to: 'original@example.test', to: 'andresmongeliano@gmail.com' });
+    expect(JSON.parse(transport.mock.calls[1][1].body)).toMatchObject({ from: 'feedback@example.test', reply_to: 'original@example.test', to: 'andres.monge.liano@gmail.com' });
     const row = await b.get(recordId);
     expect(row).toMatchObject({ notification: 'accepted', attempts: 2, providerId: 'synthetic-provider-id' });
     expect(row?.firstAttemptAt?.toISOString()).toBe(firstAttempt);

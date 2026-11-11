@@ -27,11 +27,13 @@ Delivery claims expire after 30 seconds; each awaited HTTP attempt has a 5-secon
 
 Resend currently retains idempotency keys for 24 hours; the application uses a conservative 23-hour retry window from the first claimed attempt. Retries must use the original provider account/key scope and immutable envelope. A new Resend account is not a safe retry target for uncertain old records. Provider/account changes require operator reconciliation first. Do not bypass the window by editing rows or assigning a fresh key. If the request never reached the provider, a crash can still leave uncertainty: prefer preserving that uncertainty over duplicate mail.
 
-## Sender activation: owner decision remains
+## Sender activation
 
-The fixed recipient is exactly **andresmongeliano@gmail.com**. It is a recipient, not a verified sending domain. Submitter email is validated Reply-To, never From.
+On 2026-11-11 the founder approved initial delivery using their Resend account and its `onboarding@resend.dev` test sender, with the API credential stored in 1Password and configured privately in Vercel. This is a test-sender setup; an owned verified sending domain remains a later decision.
 
-Recommended: approve a Resend account, an owned verified sending domain/subdomain and one bare From email on that domain, with a sending-only domain-scoped API credential. Set server-only `RESEND_API_KEY` and `FEEDBACK_FROM_EMAIL` privately for the authorized runtime. No SDK or shared email platform is required. Leave both empty until approved; saving still works.
+The fixed recipient is exactly **andres.monge.liano@gmail.com**. It is a recipient, not a verified sending domain. Submitter email is validated Reply-To, never From.
+
+Recommended: approve a Resend account, an owned verified sending domain/subdomain and one bare From email on that domain, with a sending-only domain-scoped API credential. Set server-only `RESEND_API_KEY` and `FEEDBACK_FROM_EMAIL` privately for the authorized runtime. No SDK or shared email platform is required. Without approved email configuration, leave both empty; saving still works.
 
 Alternative: separately approve a Gmail sending account and consent/credential lifecycle using `gmail.send`. Nami's existing Google login (`openid email profile`) and the assistant's Google Workspace connection do not grant app-runtime outbound permission. Gmail would require a different adapter and a revised uncertain-retry policy; it is not implemented. Do not reuse OAuth secrets/scopes or provision paid services, DNS or domains without approval.
 
