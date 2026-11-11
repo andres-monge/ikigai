@@ -9,16 +9,25 @@ function type(text = 'Navigation could be clearer') { fireEvent.change(screen.ge
 const response = (notification = 'unavailable') => new Response(JSON.stringify({ id: crypto.randomUUID(), saved: true, notification }), { headers: { 'content-type': 'application/json' } });
 
 describe('feedback dialog', () => {
-  it('retains text across close/reopen and shows saved success with honest email status', async () => {
-    const fetch = vi.fn(async () => response()); vi.stubGlobal('fetch', fetch);
-    render(<FeedbackDialog page="map" />); open(); type();
+  it.each(['accepted', 'unavailable', 'failed', 'uncertain'])('closes after a confirmed save with %s notification, announces success and clears the draft', async notification => {
+    let finish!: (value: Response) => void;
+    const fetch = vi.fn(() => new Promise<Response>(resolve => { finish = resolve; })); vi.stubGlobal('fetch', fetch);
+    render(<FeedbackDialog page="map" />);
+    const trigger = screen.getByRole('button', { name: 'Send feedback' });
+    trigger.focus(); open(); type();
     fireEvent.click(screen.getByRole('button', { name: 'Close' })); open();
     expect((screen.getByLabelText('Your feedback') as HTMLTextAreaElement).value).toBe('Navigation could be clearer');
     fireEvent.click(screen.getByRole('button', { name: 'Send', exact: true }));
+    expect(screen.getByRole('dialog')).toBeTruthy();
+    expect(screen.queryByText('Feedback saved. Thank you.')).toBeNull();
+    finish(response(notification));
     await screen.findByText('Feedback saved. Thank you.');
-    expect(screen.getByText(/Email notification is unavailable/)).toBeTruthy();
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+    await waitFor(() => expect(document.activeElement).toBe(trigger));
     expect(JSON.parse(fetch.mock.calls[0][1].body)).toMatchObject({ page: 'map', text: 'Navigation could be clearer' });
     expect(JSON.parse(fetch.mock.calls[0][1].body)).not.toHaveProperty('email');
+    open();
+    expect((screen.getByLabelText('Your feedback') as HTMLTextAreaElement).value).toBe('');
   });
   it('retries an uncertain request with the exact frozen text/key and prevents double sends', async () => {
     let finish!: (value: Response) => void;
