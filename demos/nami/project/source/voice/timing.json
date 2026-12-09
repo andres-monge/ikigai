@@ -1,0 +1,189 @@
+[
+  {
+    "scene": 1,
+    "window": [
+      0,
+      8
+    ],
+    "text": "Nami is an AI guide for chasing your curiosity and finding a craft you want to get better at.",
+    "voice": "bf_emma",
+    "language": "en-gb",
+    "modelSpeed": 0.81,
+    "take": "assets/audio/narration/scene-01.wav",
+    "takeStart": 0.24,
+    "takeEnd": 6.945,
+    "cues": [
+      {
+        "start": 0.413,
+        "end": 4.313,
+        "text": "Nami is an AI guide\nfor chasing your curiosity"
+      },
+      {
+        "start": 4.313,
+        "end": 6.825,
+        "text": "and finding a craft\nyou want to get better at."
+      }
+    ]
+  },
+  {
+    "scene": 2,
+    "window": [
+      8,
+      18
+    ],
+    "text": "Nami suggests small projects tailored to your interests and situation. You can talk them through and adjust them together.",
+    "voice": "bf_emma",
+    "language": "en-gb",
+    "modelSpeed": 0.82,
+    "take": "assets/audio/narration/scene-02.wav",
+    "takeStart": 8.38,
+    "takeEnd": 16.162,
+    "cues": [
+      {
+        "start": 8.553,
+        "end": 13.528,
+        "text": "Nami suggests small projects tailored\nto your interests and situation."
+      },
+      {
+        "start": 13.528,
+        "end": 16.032,
+        "text": "You can talk them through\nand adjust them together."
+      }
+    ]
+  },
+  {
+    "scene": 3,
+    "window": [
+      18,
+      29
+    ],
+    "text": "Here, I was curious about AI research. We adapted a beginner walkthrough so I could try the work.",
+    "voice": "bf_emma",
+    "language": "en-gb",
+    "modelSpeed": 0.75,
+    "take": "assets/audio/narration/scene-03.wav",
+    "takeStart": 18.52,
+    "takeEnd": 26.469,
+    "cues": [
+      {
+        "start": 18.693,
+        "end": 22.578,
+        "text": "Here, I was curious about AI research."
+      },
+      {
+        "start": 22.578,
+        "end": 26.239,
+        "text": "We adapted a beginner walkthrough\nso I could try the work."
+      }
+    ]
+  },
+  {
+    "scene": 4,
+    "window": [
+      29,
+      35
+    ],
+    "text": "The guidance continues after you try it.",
+    "voice": "bf_emma",
+    "language": "en-gb",
+    "modelSpeed": 0.86,
+    "take": "assets/audio/narration/scene-04.wav",
+    "takeStart": 29.47,
+    "takeEnd": 32.197,
+    "cues": [
+      {
+        "start": 29.61,
+        "end": 32.087,
+        "text": "The guidance continues after you try it."
+      }
+    ]
+  },
+  {
+    "scene": 5,
+    "window": [
+      35,
+      46
+    ],
+    "text": "Bring back what happened. Nami helps you understand what drew you in, and whether you want to keep exploring.",
+    "voice": "bf_emma",
+    "language": "en-gb",
+    "modelSpeed": 0.82,
+    "take": "assets/audio/narration/scene-05.wav",
+    "takeStart": 35.3,
+    "takeEnd": 41.812,
+    "cues": [
+      {
+        "start": 35.444,
+        "end": 37.394,
+        "text": "Bring back what happened."
+      },
+      {
+        "start": 37.394,
+        "end": 39.734,
+        "text": "Nami helps you understand\nwhat drew you in,"
+      },
+      {
+        "start": 39.734,
+        "end": 41.712,
+        "text": "and whether you want to keep exploring."
+      }
+    ]
+  },
+  {
+    "scene": 6,
+    "window": [
+      46,
+      54
+    ],
+    "text": "With Nami you get a personalized companion to guide you every step of the way as you follow your curiosity.",
+    "voice": "bf_emma",
+    "language": "en-gb",
+    "modelSpeed": 0.83,
+    "take": "assets/audio/narration/scene-06.wav",
+    "takeStart": 46.12,
+    "takeEnd": 53.295,
+    "cues": [
+      {
+        "start": 46.243,
+        "end": 49.093,
+        "text": "With Nami you get\na personalized companion"
+      },
+      {
+        "start": 49.093,
+        "end": 51.418,
+        "text": "to guide you every step of the way"
+      },
+      {
+        "start": 51.418,
+        "end": 53.175,
+        "text": "as you follow your curiosity."
+      }
+    ]
+  },
+  {
+    "scene": 7,
+    "window": [
+      54,
+      60
+    ],
+    "text": "Find a craft you enjoy practising—not just the rewards of being good at it.",
+    "voice": "bf_emma",
+    "language": "en-gb",
+    "modelSpeed": 0.84,
+    "take": "assets/audio/narration/scene-07.wav",
+    "takeStart": 54.13,
+    "takeEnd": 59.183,
+    "cues": [
+      {
+        "start": 54.295,
+        "end": 56.82,
+        "text": "Find a craft you enjoy practising—"
+      },
+      {
+        "start": 56.82,
+        "end": 59.073,
+        "text": "not just the rewards\nof being good at it."
+      }
+    ]
+  }
+]

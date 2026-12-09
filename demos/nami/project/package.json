@@ -1,0 +1,7 @@
+{
+  "name": "nami-demo-polish",
+  "private": true,
+  "dependencies": {
+    "hyperframes": "0.10.2"
+  }
+}

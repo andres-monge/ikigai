@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Nami · Chase your curiosity</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/vendor/gsap.min.js"></script>
+</head>
+<body>
+  <main id="root" data-composition-id="nami-demo" data-start="0" data-duration="60" data-width="1920" data-height="1080" data-fps="30">
+    <div id="scene-1" class="clip" data-composition-id="scene-1" data-composition-src="compositions/scene-1.html" data-start="0" data-duration="8" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="scene-2" class="clip" data-composition-id="scene-2" data-composition-src="compositions/scene-2.html" data-start="8" data-duration="10" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="scene-3" class="clip" data-composition-id="scene-3" data-composition-src="compositions/scene-3.html" data-start="18" data-duration="11" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="scene-4" class="clip" data-composition-id="scene-4" data-composition-src="compositions/scene-4.html" data-start="29" data-duration="6" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="scene-5" class="clip" data-composition-id="scene-5" data-composition-src="compositions/scene-5.html" data-start="35" data-duration="11" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="scene-6" class="clip" data-composition-id="scene-6" data-composition-src="compositions/scene-6.html" data-start="46" data-duration="8" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <div id="scene-7" class="clip" data-composition-id="scene-7" data-composition-src="compositions/scene-7.html" data-start="54" data-duration="6" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    <audio id="narration" class="clip" src="assets/audio/narration/voice.wav" data-start="0" data-duration="60" data-track-index="1" data-volume="1" preload="auto"></audio>
+    <audio id="music" data-automation='{"version":1,"lanes":[{"target":"volume","points":[{"t":0,"v":1},{"t":21.63,"v":1},{"t":21.97,"v":0.43},{"t":26.43,"v":0.43},{"t":27.12,"v":1},{"t":60,"v":1}]}]}' class="clip" src="assets/audio/score/music.wav" data-start="0" data-duration="60" data-track-index="2" data-volume="0.75" preload="auto"></audio>
+    <audio id="foley" class="clip" src="assets/audio/score/foley.wav" data-start="0" data-duration="60" data-track-index="3" data-volume="0.88" preload="auto"></audio>
+  </main>
+  <script>
+    window.__timelines = window.__timelines || {};
+    window.__timelines["nami-demo"] = gsap.timeline({paused:true}).set({}, {}, 60);
+  </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<template>
+  <div id="root" data-composition-id="scene-1" data-width="1920" data-height="1080" data-duration="8" style="position:absolute;inset:0">
+    <div id="nami-shot-1" class="set ">
+      <div class="backdrop"></div>
+      <div class="rig" data-layout-allow-overflow><div class="window" data-layout-allow-overflow><div class="bar" data-layout-allow-overflow><div class="brand "><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" fill="none" stroke="#4DB6AC" stroke-width="2"/>
+  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#4DB6AC"/>
+</svg><span>Nami</span></div><div class="tabs"><span>Chat</span><span>Your Map</span></div></div><div class="composer"><span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span><div class="input"><span class="placeholder">Message Nami</span></div><span class="send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-7 7 7-7 7 7"/></svg></span></div></div></div>
+      <h1 class="hero-question" data-hold="reading">Would I enjoy <span class="highlight"><i></i><b>AI research?</b></span></h1><div class="brand floating"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" fill="none" stroke="#4DB6AC" stroke-width="2"/>
+  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#4DB6AC"/>
+</svg><span>Nami</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({paused: true});
+      const el = (selector) => "#nami-shot-1 " + selector;
+      const set = (selector, values, time = 0) => tl.set(el(selector), values, time);
+      const move = (selector, values, time) => tl.to(el(selector), values, time);
+      
+      set(".rig", {opacity:0,y:370});
+      set(".bar .brand", {opacity:0});
+      set(".floating", {x:528,y:325,scale:2.7});
+      set(".hero-question", {opacity:0,y:25});
+      set(".composer", {bottom:384});
+      set(".highlight i", {scaleX:0});
+      move(".floating", {x:0,y:338,scale:1,duration:.85,ease:"power3.inOut"}, .83);
+      move(".rig", {opacity:1,y:338,duration:.68,ease:"power3.out"}, 1.05);
+      move(".hero-question", {opacity:1,y:0,duration:.57,ease:"power3.out"}, 1.72);
+      move(".highlight i", {scaleX:1,duration:.47,ease:"power2.inOut"}, 2.35);
+      move(".hero-question", {opacity:0,y:-24,duration:.35,ease:"power2.in"}, 7.16);
+      move(".rig", {y:0,duration:.68,ease:"power3.inOut"}, 7.28);
+      move(".floating", {y:0,duration:.68,ease:"power3.inOut"}, 7.28);
+      move(".composer", {bottom:84,duration:.68,ease:"power3.inOut"}, 7.28);
+      
+      tl.set({}, {}, 8);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-1"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,33 @@
+<template>
+  <div id="root" data-composition-id="scene-5" data-width="1920" data-height="1080" data-duration="11" style="position:absolute;inset:0">
+    <div id="nami-shot-5" class="set returning">
+      <div class="backdrop"></div>
+      <div class="rig" data-layout-allow-overflow><div class="window" data-layout-allow-overflow><div class="bar" data-layout-allow-overflow><div class="brand "><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" fill="none" stroke="#4DB6AC" stroke-width="2"/>
+  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#4DB6AC"/>
+</svg><span>Nami</span></div><div class="tabs"><span>Chat</span><span>Your Map</span></div></div><div class="user report" data-hold="reading"><p>I enjoyed understanding it.<br>Training it was underwhelming.</p></div><div class="assistant reflection" data-hold="reading"><div class="byline"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" fill="none" stroke="#4DB6AC" stroke-width="2"/>
+  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#4DB6AC"/>
+</svg><b>Nami</b></div><p><span class="stream"></span></p></div></div></div>
+      
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({paused: true});
+      const el = (selector) => "#nami-shot-5 " + selector;
+      const set = (selector, values, time = 0) => tl.set(el(selector), values, time);
+      const move = (selector, values, time) => tl.to(el(selector), values, time);
+      
+      set(".rig", {x:-174,y:-278,scale:1.23});
+      set(".reflection", {opacity:0,y:12});
+      move(".reflection", {opacity:1,y:0,duration:.36,ease:"power3.out"}, 3.75);
+      set(".reflection .stream", {textContent:"That doesn’t"}, 3.93);
+      set(".reflection .stream", {textContent:"That doesn’t rule out"}, 4.29);
+      set(".reflection .stream", {textContent:"That doesn’t rule out research."}, 4.69);
+      tl.set({}, {}, 11);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-5"] = tl;
+    })();
+  </script>
+</template>

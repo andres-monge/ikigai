@@ -1,0 +1,22 @@
+{
+  "foley.wav": {
+    "integrated_lufs": -50.1,
+    "true_peak_dbtp": -27.9
+  },
+  "music.wav": {
+    "integrated_lufs": -32.5,
+    "true_peak_dbtp": -18.2
+  },
+  "stems/bass.wav": {
+    "integrated_lufs": -39.0,
+    "true_peak_dbtp": -29.9
+  },
+  "stems/brushes.wav": {
+    "integrated_lufs": -50.3,
+    "true_peak_dbtp": -30.4
+  },
+  "stems/keys.wav": {
+    "integrated_lufs": -33.2,
+    "true_peak_dbtp": -19.1
+  }
+}

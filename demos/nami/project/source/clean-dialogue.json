@@ -1,0 +1,50 @@
+{
+  "policy": "Condensed adaptation of the founder’s real Nami sessions. The approved narration and its two revisions are in voice/script.txt.",
+  "dialogue": [
+    {
+      "scene": 2,
+      "assistant": "Try a small experiment with an AI model.",
+      "user": "Could we use this beginner walkthrough?",
+      "source": [
+        "map revision 2",
+        "message 45"
+      ]
+    },
+    {
+      "scene": 3,
+      "assistant": "Let’s use it for one small training experiment.",
+      "project": "Compare the model before and after training.",
+      "source": [
+        55
+      ]
+    },
+    {
+      "scene": 4,
+      "user": "I’ve finished the walkthrough.",
+      "source": [
+        56
+      ]
+    },
+    {
+      "scene": 5,
+      "user": "I enjoyed understanding it. Training it was underwhelming.",
+      "assistant": "That doesn’t rule out research.",
+      "source": [
+        58,
+        59,
+        67
+      ]
+    },
+    {
+      "scene": 6,
+      "user": "I’m more excited about building my app.",
+      "assistant": "Focus there. Keep research open.",
+      "source": [
+        60,
+        61,
+        66,
+        67
+      ]
+    }
+  ]
+}

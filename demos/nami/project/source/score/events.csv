@@ -1,0 +1,258 @@
+seconds,stem,gesture,midi_pitch,held_beats,gain_before_bus,pan
+0.0,bass,muted bass,38,2.16,0.3608,0
+0.0,keys,Dmaj9,54,3.0,0.2158,-0.168
+0.0123,keys,Dmaj9,61,3.0,0.1808,0.0
+0.024,keys,Dmaj9,64,3.0,0.1847,0.072
+0.0457,keys,Dmaj9,69,3.0,0.1842,0.192
+0.08,keys,opening figure and variations,69,0.66,0.304,0.155
+0.5933,keys,opening figure and variations,74,1.48,0.323,0.155
+2.6667,bass,muted bass,38,2.304,0.3388,0
+2.6667,keys,Gmaj9/D,55,3.2,0.1977,-0.144
+2.6757,keys,Gmaj9/D,59,3.2,0.1644,-0.048
+2.6858,keys,Gmaj9/D,66,3.2,0.1652,0.12
+2.703,keys,Gmaj9/D,69,3.2,0.1745,0.192
+3.08,keys,opening figure and variations,71,0.63,0.2394,0.155
+3.5867,keys,opening figure and variations,69,1.04,0.2128,0.155
+5.0333,bass,muted bass,45,0.35,0.176,0
+5.3333,bass,muted bass,42,1.728,0.3432,0
+5.3333,brushes,felt kick,,,0.289,-0.045
+5.3333,keys,D6/F#,57,2.4,0.1922,-0.096
+5.3465,keys,D6/F#,59,2.4,0.1644,-0.048
+5.3528,keys,D6/F#,62,2.4,0.1771,0.024
+5.3603,keys,D6/F#,66,2.4,0.1709,0.12
+5.6867,keys,opening figure and variations,66,0.6,0.2242,0.155
+5.6932,brushes,short seed shake,,,0.1085,0.302
+6.0133,brushes,brush on skin,,,0.2808,-0.22
+6.2,keys,opening figure and variations,69,1.1,0.2318,0.155
+6.3743,brushes,short seed shake,,,0.0888,0.275
+7.0067,brushes,felt kick,,,0.1394,-0.045
+7.0362,brushes,short seed shake,,,0.1234,0.184
+7.3513,brushes,brush on skin,,,0.2145,-0.22
+7.6933,bass,muted bass,39,0.32,0.176,0
+7.6991,brushes,short seed shake,,,0.1287,0.199
+7.86,brushes,brush on skin,,,0.1092,-0.16
+8.0,bass,muted bass,40,2.304,0.3872,0
+8.0,brushes,felt kick,,,0.289,-0.045
+8.0,keys,Em9,55,3.2,0.2345,-0.144
+8.011,keys,Em9,59,3.2,0.1868,-0.048
+8.0263,keys,Em9,62,3.2,0.1871,0.024
+8.0394,keys,Em9,66,3.2,0.1911,0.12
+8.0667,keys,opening figure and variations,71,1.2,0.2736,0.155
+8.353,brushes,short seed shake,,,0.0865,0.247
+8.68,brushes,brush on skin,,,0.2808,-0.22
+9.0315,brushes,short seed shake,,,0.1156,0.324
+9.0533,keys,opening figure and variations,69,0.58,0.2052,0.155
+9.5533,keys,opening figure and variations,66,1.1,0.2242,0.155
+9.6733,brushes,felt kick,,,0.1394,-0.045
+9.7077,brushes,short seed shake,,,0.1314,0.173
+10.018,brushes,brush on skin,,,0.2145,-0.22
+10.3639,brushes,short seed shake,,,0.1137,0.317
+10.6667,bass,muted bass,45,1.512,0.3212,0
+10.6667,brushes,felt kick,,,0.289,-0.045
+10.6667,keys,A13sus,55,2.1,0.1782,-0.144
+10.6785,keys,A13sus,59,2.1,0.1528,-0.048
+10.6907,keys,A13sus,62,2.1,0.1643,0.024
+10.696,keys,A13sus,66,2.1,0.1682,0.12
+11.0183,brushes,short seed shake,,,0.1231,0.268
+11.3467,brushes,brush on skin,,,0.2808,-0.22
+11.6929,brushes,short seed shake,,,0.132,0.192
+12.21,foley,composer key,,,0.68,-0.1
+12.34,brushes,felt kick,,,0.1394,-0.045
+12.36,bass,muted bass,40,0.55,0.176,0
+12.3609,brushes,short seed shake,,,0.1256,0.157
+12.37,foley,composer key,,,0.35,-0.18
+12.68,foley,composer key,,,0.56,0.05
+12.6847,brushes,brush on skin,,,0.2145,-0.22
+12.97,foley,composer key,,,0.45,0.12
+13.0298,brushes,short seed shake,,,0.0916,0.173
+13.17,foley,composer key,,,0.54,-0.12
+13.2133,brushes,brush on skin,,,0.1092,-0.16
+13.3333,bass,muted bass,38,1.98,0.3608,0
+13.3333,brushes,felt kick,,,0.289,-0.045
+13.3333,keys,Dmaj9,54,2.75,0.206,-0.168
+13.342,keys,Dmaj9,61,2.75,0.1797,0.0
+13.3545,keys,Dmaj9,64,2.75,0.1713,0.072
+13.3735,keys,Dmaj9,69,2.75,0.173,0.192
+13.61,foley,composer key,,,0.62,-0.09
+13.6866,brushes,short seed shake,,,0.1292,0.267
+13.86,foley,composer key,,,0.42,0.13
+14.0133,brushes,brush on skin,,,0.2808,-0.22
+14.0333,keys,opening figure and variations,69,1.46,0.2356,0.155
+14.13,foley,composer key,,,0.53,0.04
+14.36,brushes,short seed shake,,,0.0955,0.259
+14.54,foley,composer key,,,0.42,-0.13
+14.76,foley,composer key,,,0.46,0.1
+15.0067,brushes,felt kick,,,0.1394,-0.045
+15.0383,brushes,short seed shake,,,0.114,0.243
+15.08,foley,composer key,,,0.56,0.06
+15.3513,brushes,brush on skin,,,0.2145,-0.22
+15.54,keys,opening figure and variations,66,0.49,0.1862,0.155
+15.68,bass,muted bass,37,0.31,0.176,0
+15.6897,brushes,short seed shake,,,0.0938,0.31
+16.0,bass,muted bass,35,1.296,0.3344,0
+16.0,brushes,felt kick,,,0.289,-0.045
+16.0,foley,send button,,,0.8,0.07
+16.0,keys,Bm9,54,1.8,0.1916,-0.168
+16.0119,keys,Bm9,57,1.8,0.1669,-0.096
+16.027,keys,Bm9,61,1.8,0.1713,0.0
+16.0424,keys,Bm9,62,1.8,0.1593,0.024
+16.3579,brushes,short seed shake,,,0.0905,0.217
+16.68,brushes,brush on skin,,,0.2808,-0.22
+17.0327,brushes,short seed shake,,,0.0964,0.183
+17.6333,bass,muted bass,42,0.35,0.176,0
+17.6733,brushes,felt kick,,,0.1394,-0.045
+17.7018,brushes,short seed shake,,,0.0989,0.197
+17.8467,brushes,brush on skin,,,0.1092,-0.16
+18.0,bass,muted bass,43,2.2319999999999998,0.418,0
+18.0,brushes,felt kick,,,0.2788,-0.045
+18.0,keys,Gmaj9,54,3.1,0.2478,-0.168
+18.0131,keys,Gmaj9,57,3.1,0.2194,-0.096
+18.018,brushes,brush on skin,,,0.2145,-0.22
+18.0288,keys,Gmaj9,59,3.1,0.2137,-0.048
+18.0376,keys,Gmaj9,62,3.1,0.2171,0.024
+18.0533,keys,opening figure and variations,74,1.44,0.285,0.155
+18.3578,brushes,short seed shake,,,0.0959,0.241
+18.6667,brushes,felt kick,,,0.289,-0.045
+19.022,brushes,short seed shake,,,0.1294,0.216
+19.3467,brushes,brush on skin,,,0.2808,-0.22
+19.3533,keys,opening figure and variations,71,1.15,0.209,0.155
+19.6966,brushes,short seed shake,,,0.1227,0.313
+20.34,brushes,felt kick,,,0.1394,-0.045
+20.3667,bass,muted bass,42,0.3,0.176,0
+20.3742,brushes,short seed shake,,,0.1144,0.323
+20.6667,bass,muted bass,40,1.7999999999999998,0.3388,0
+20.6667,keys,Em9,55,2.5,0.1924,-0.144
+20.6801,keys,Em9,59,2.5,0.1741,-0.048
+20.6847,brushes,brush on skin,,,0.2145,-0.22
+20.696,keys,Em9,62,2.5,0.1636,0.024
+20.7096,keys,Em9,66,2.5,0.169,0.12
+21.0246,brushes,short seed shake,,,0.114,0.326
+21.18,keys,opening figure and variations,69,0.56,0.2166,0.155
+21.3333,brushes,felt kick,,,0.289,-0.045
+21.6867,keys,opening figure and variations,66,1.02,0.2052,0.155
+21.6921,brushes,short seed shake,,,0.0949,0.249
+22.0133,brushes,brush on skin,,,0.2808,-0.22
+22.36,bass,muted bass,44,0.28,0.176,0
+22.3673,brushes,short seed shake,,,0.1203,0.299
+22.6667,bass,muted bass,45,1.08,0.3344,0
+22.6667,keys,Aadd9,57,1.5,0.1916,-0.096
+22.6779,keys,Aadd9,59,1.5,0.1638,-0.048
+22.6916,keys,Aadd9,64,1.5,0.159,0.072
+22.6922,keys,Aadd9,61,1.5,0.1711,0.0
+23.0067,brushes,felt kick,,,0.1394,-0.045
+23.0237,brushes,short seed shake,,,0.1018,0.207
+23.3513,brushes,brush on skin,,,0.2145,-0.22
+23.6667,bass,muted bass,45,0.27,0.176,0
+23.7024,brushes,short seed shake,,,0.0925,0.196
+23.88,brushes,brush on skin,,,0.1092,-0.16
+24.0,bass,muted bass,42,2.304,0.4224,0
+24.0,brushes,felt kick,,,0.289,-0.045
+24.0,keys,Dmaj9/F#,57,3.2,0.2505,-0.096
+24.0102,keys,Dmaj9/F#,61,3.2,0.2159,0.0
+24.0232,keys,Dmaj9/F#,62,3.2,0.2164,0.024
+24.0435,keys,Dmaj9/F#,64,3.2,0.2015,0.072
+24.08,keys,opening figure and variations,69,0.72,0.2584,0.155
+24.3469,brushes,short seed shake,,,0.1123,0.319
+24.6667,keys,opening figure and variations,74,1.25,0.2698,0.155
+24.68,brushes,brush on skin,,,0.2808,-0.22
+25.0371,brushes,short seed shake,,,0.1188,0.267
+25.6733,brushes,felt kick,,,0.1394,-0.045
+25.708,brushes,short seed shake,,,0.1199,0.256
+26.018,brushes,brush on skin,,,0.2145,-0.22
+26.34,bass,muted bass,42,0.28,0.176,0
+26.3669,brushes,short seed shake,,,0.0991,0.25
+26.6667,bass,muted bass,43,1.584,0.33,0
+26.6667,brushes,felt kick,,,0.289,-0.045
+26.6667,keys,G6/9,55,2.2,0.1931,-0.144
+26.6815,keys,G6/9,59,2.2,0.1653,-0.048
+26.6956,keys,G6/9,62,2.2,0.1669,0.024
+26.6979,keys,G6/9,64,2.2,0.1598,0.072
+27.0282,brushes,short seed shake,,,0.1304,0.292
+27.12,keys,opening figure and variations,71,0.77,0.2052,0.155
+27.3467,brushes,brush on skin,,,0.2808,-0.22
+27.7089,brushes,short seed shake,,,0.1312,0.214
+27.7667,keys,opening figure and variations,69,1.05,0.1862,0.155
+28.34,brushes,felt kick,,,0.1394,-0.045
+30.0,bass,muted bass,35,3.384,0.2091,0
+30.0,keys,Bm7(add11),54,4.7,0.1672,-0.168
+30.0109,keys,Bm7(add11),57,4.7,0.1474,-0.096
+30.0216,keys,Bm7(add11),62,4.7,0.151,0.024
+30.0369,keys,Bm7(add11),64,4.7,0.1377,0.072
+30.5,keys,opening figure and variations,66,2.45,0.1976,0.155
+32.6667,keys,opening figure and variations,64,1.5,0.1558,0.155
+35.0,bass,muted bass,43,4.32,0.2028,0
+35.0,keys,Gmaj9,54,6.0,0.1745,-0.168
+35.0137,keys,Gmaj9,57,6.0,0.1364,-0.096
+35.0191,keys,Gmaj9,59,6.0,0.1392,-0.048
+35.0356,keys,Gmaj9,62,6.0,0.1378,0.024
+36.1667,keys,opening figure and variations,62,2.25,0.1824,0.155
+38.4,keys,opening figure and variations,66,1.75,0.152,0.155
+40.0,bass,muted bass,42,3.0959999999999996,0.2059,0
+40.0,keys,Dmaj9/F#,57,4.3,0.1744,-0.096
+40.0099,keys,Dmaj9/F#,61,4.3,0.1513,0.0
+40.0188,keys,Dmaj9/F#,62,4.3,0.1494,0.024
+40.0356,keys,Dmaj9/F#,64,4.3,0.1462,0.072
+41.0,keys,opening figure and variations,64,1.85,0.1748,0.155
+43.3667,keys,opening figure and variations,61,1.68,0.1634,0.155
+44.0,bass,muted bass,45,1.656,0.1932,0
+44.0,keys,Asus2,57,2.3,0.1629,-0.096
+44.0137,keys,Asus2,59,2.3,0.1386,-0.048
+44.0278,keys,Asus2,64,2.3,0.1333,0.072
+46.0,bass,muted bass,43,2.16,0.4004,0
+46.0,brushes,felt kick,,,0.2196,-0.045
+46.0,keys,Gmaj9,54,3.0,0.2376,-0.168
+46.0129,keys,Gmaj9,57,3.0,0.1924,-0.096
+46.0256,keys,Gmaj9,59,3.0,0.2027,-0.048
+46.0294,keys,Gmaj9,62,3.0,0.2084,0.024
+46.08,keys,opening figure and variations,69,0.66,0.3078,0.155
+46.3583,brushes,short seed shake,,,0.1053,0.198
+46.5933,keys,opening figure and variations,74,1.32,0.3078,0.155
+46.68,brushes,brush on skin,,,0.2808,-0.22
+47.0329,brushes,short seed shake,,,0.0901,0.26
+47.6733,brushes,felt kick,,,0.1059,-0.045
+47.7001,brushes,short seed shake,,,0.0899,0.243
+48.018,brushes,brush on skin,,,0.2145,-0.22
+48.3333,bass,muted bass,42,0.38,0.176,0
+48.3645,brushes,short seed shake,,,0.0968,0.21
+48.5267,brushes,brush on skin,,,0.1092,-0.16
+48.6667,bass,muted bass,40,1.728,0.3388,0
+48.6667,brushes,felt kick,,,0.2196,-0.045
+48.6667,keys,Em9,55,2.4,0.1883,-0.144
+48.6796,keys,Em9,59,2.4,0.1789,-0.048
+48.6871,keys,Em9,62,2.4,0.1743,0.024
+48.7033,keys,Em9,66,2.4,0.1696,0.12
+49.0,keys,opening figure and variations,71,0.72,0.2242,0.155
+49.0208,brushes,short seed shake,,,0.1108,0.214
+49.3467,brushes,brush on skin,,,0.2808,-0.22
+49.5333,keys,opening figure and variations,69,1.1,0.2204,0.155
+49.7035,brushes,short seed shake,,,0.1081,0.155
+50.34,brushes,felt kick,,,0.1059,-0.045
+50.3669,brushes,short seed shake,,,0.129,0.158
+50.6847,brushes,brush on skin,,,0.2145,-0.22
+51.0,bass,muted bass,44,0.35,0.176,0
+51.0239,brushes,short seed shake,,,0.1125,0.185
+51.3333,bass,muted bass,45,2.016,0.3344,0
+51.3333,brushes,felt kick,,,0.2196,-0.045
+51.3333,keys,A13sus,55,2.8,0.1917,-0.144
+51.3436,keys,A13sus,59,2.8,0.1613,-0.048
+51.3507,keys,A13sus,62,2.8,0.1647,0.024
+51.3637,keys,A13sus,66,2.8,0.1679,0.12
+51.6,keys,opening figure and variations,66,0.83,0.209,0.155
+51.6893,brushes,short seed shake,,,0.1182,0.221
+52.0133,brushes,brush on skin,,,0.2808,-0.22
+52.2467,keys,opening figure and variations,64,1.3,0.2128,0.155
+52.3734,brushes,short seed shake,,,0.127,0.317
+53.0067,brushes,felt kick,,,0.1059,-0.045
+53.0321,brushes,short seed shake,,,0.0878,0.314
+53.3513,brushes,brush on skin,,,0.2145,-0.22
+53.6,bass,muted bass,45,0.39,0.176,0
+54.0,bass,muted bass,38,3.7439999999999998,0.3696,0
+54.0,brushes,felt kick,,,0.204,-0.045
+54.0,keys,D6/9,54,5.2,0.2121,-0.168
+54.0116,keys,D6/9,59,5.2,0.1923,-0.048
+54.018,keys,D6/9,62,5.2,0.1946,0.024
+54.0431,keys,D6/9,64,5.2,0.1799,0.072
+54.0512,keys,D6/9,69,5.2,0.1861,0.192
+54.08,keys,opening figure and variations,69,0.89,0.2432,0.155
+54.8867,keys,opening figure and variations,66,1.31,0.209,0.155
+56.32,keys,opening figure and variations,62,2.62,0.2014,0.155
