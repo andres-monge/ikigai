@@ -94,6 +94,29 @@ describe('private conversation review', () => {
     const report=await retrieveConversation({participantKey:'fictional',snapshot:snapshot(),client:{listItems:vi.fn().mockResolvedValue({data,hasMore:false})}});
     expect(report.pagination).toBe('complete');expect(report.contentCoverage).toBe('partial');expect(report.complete).toBe(false);expect(report.messages).toEqual([]);expect(JSON.stringify(report)).not.toContain('unrecognized');
   });
+  it('accepts saved internal item IDs without markers and preserves only conversation text',async()=>{
+    const userText='Refresh\n'+JSON.stringify({version:1,note:'My own message about internalContextItemIds and marker fields'});
+    const data=[message('internal','user','Refresh\n'+JSON.stringify({version:1,marker:'server-marker',secret:'hidden context'})),message('u','user',userText),{id:'reason',type:'reasoning',summary:'hidden reasoning'},{id:'tool',type:'function_call',arguments:'hidden tool payload'},message('a','assistant','A fictional answer')];
+    const report=await retrieveConversation({participantKey:'fictional',snapshot:snapshot([turn({kind:'completed',internalContextItemIds:['internal'],displayProjection:{userItemId:'u',assistantItemIds:['a']}},'completed')]),client:{listItems:vi.fn().mockResolvedValue({data,hasMore:false})}});
+    expect(report.messages.map(({role,text,context})=>({role,text,context}))).toEqual([{role:'user',text:userText,context:'bound-turn'},{role:'assistant',text:'A fictional answer',context:'bound-turn'}]);
+    expect(report.excludedInternalItems).toBe(1);expect(report.gaps).toEqual([]);
+    expect(report.pagination).toBe('complete');expect(report.contentCoverage).toBe('complete');expect(report.complete).toBe(true);
+    const markdown=renderConversationMarkdown(report);
+    expect(markdown).toContain(userText);expect(markdown).toContain('A fictional answer');expect(markdown).not.toMatch(/hidden context|hidden reasoning|hidden tool payload|server-marker/);
+  });
+  it('still flags unknown context alongside a verified internal item ID',async()=>{
+    const data=[message('internal','user','Refresh\n'+JSON.stringify({version:1,marker:'known'})),message('unknown','user','Refresh\n'+JSON.stringify({version:1,marker:'unknown',secret:'hidden context'})),message('u','user','A fictional question'),message('a','assistant','A fictional answer')];
+    const report=await retrieveConversation({participantKey:'fictional',snapshot:snapshot([turn({internalContextItemIds:['internal'],displayProjection:{userItemId:'u',assistantItemIds:['a']}},'completed')]),client:{listItems:vi.fn().mockResolvedValue({data,hasMore:false})}});
+    expect(report.messages.map(x=>x.text)).toEqual(['A fictional question','A fictional answer']);expect(report.excludedInternalItems).toBe(2);
+    expect(report.gaps).toEqual([{source:expect.any(String),reason:'unclassified-internal-context'}]);
+    expect(report.pagination).toBe('complete');expect(report.contentCoverage).toBe('partial');expect(report.complete).toBe(false);
+  });
+  it.each([false,true])('preserves marker recovery and unresolved marker gaps with saved IDs (marker present: %s)',async(present)=>{
+    const data=[message('u','user','Question'),message('a','assistant','Answer'),...(present?[message('internal','user','Refresh\n'+JSON.stringify({version:1,marker:'saved-marker'}))]:[])];
+    const report=await retrieveConversation({participantKey:'fictional',snapshot:snapshot([turn({internalContextItemIds:['internal'],internalContextMarkers:['saved-marker'],displayProjection:{userItemId:'u',assistantItemIds:['a']}},'completed')]),client:{listItems:vi.fn().mockResolvedValue({data,hasMore:false})}});
+    expect(report.messages.map(x=>x.text)).toEqual(['Question','Answer']);expect(report.complete).toBe(present);
+    expect(report.gaps).toEqual(present?[]:[{source:'fictional',reason:'internal-context-unresolved'}]);
+  });
   it('distinguishes missing mapping with prior turns, unavailable provider and checked-empty',async()=>{
     const listItems=vi.fn();
     const missing=await retrieveConversation({participantKey:'fictional',snapshot:snapshot([turn()],null),client:{listItems}});
