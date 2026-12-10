@@ -26,6 +26,7 @@ import ws from 'ws';
 import { env } from './env.js';
 import * as schema from '../shared/schema.js';
 import { assertDisposableStorageTestUrl } from './storage.test-database-safety.js';
+import { usesLocalPostgres } from './database-transport.js';
 
 /* ────────────────────────────────────────────────────────────────────────── */
 /* Neon Serverless Database Configuration                                     */
@@ -70,9 +71,9 @@ const disposableTestConnectionString = useDisposableTestDatabase
  *
  * @see https://orm.drizzle.team/docs/connect-neon
  */
-const database = useDisposableTestDatabase
+const database = useDisposableTestDatabase || usesLocalPostgres(env.DATABASE_URL, env.NODE_ENV)
   ? drizzleNodePostgres(new NodePostgresPool({
-      connectionString: disposableTestConnectionString,
+      connectionString: disposableTestConnectionString ?? env.DATABASE_URL,
       allowExitOnIdle: true,
     }), { schema })
   : drizzleNeon({
