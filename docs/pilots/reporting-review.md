@@ -1,6 +1,8 @@
 # Early-access reporting and conversation review
 
-Use this workflow to learn what helps each participant and what to investigate next. It follows [Hiten Shah's Early Access Playbook v2.0](https://docs.google.com/document/d/1bo9n52j_M4Nx094TObZQVAq1htlB6h9XlySLgFsH710/edit): keep a Working Bet, examine actual attempts and record decisions in one Learning Thread. Full Nami conversations are primary evidence; interviews and messages can complement them. There is no PMF or love score.
+Use this workflow to learn what helps each participant and what to investigate next. It follows [Hiten Shah's Early Access Playbook v2.0](../research/2026-11-02-early-access-playbook-v2.0.md): keep a Working Bet, examine actual attempts and record decisions in one Learning Thread. Full Nami conversations are primary evidence; interviews and messages can complement them. There is no PMF or love score.
+
+Follow the [early-access foundation](early-access-approach.md) and [current working-conversations approach](2026-11-24-working-conversations.md) for recruitment decisions and daily adjustments. These supersede the original November 12 trial; use this guide for private evidence and reporting mechanics.
 
 ## Private workspace and enrollment
 
@@ -46,6 +48,12 @@ node --import tsx scripts/early-access.ts register --input notes/learning-thread
 Review after a meaningful attempt, technical incident, product change or later opportunity to choose the tool again. Write date/product version, what we believed, what happened, what we decided/owner, and the next outcome to check. Ask what changed the person's real task, not whether they produced map writes. Silence can mean off-app work, a pause or useful one-time value. A normal guidance turn can be useful. A return needs interpretation before calling it meaningful reuse of context or value.
 
 AI assisting the founder may flag source-linked corrections, rephrasing, unmet requests and useful moments, with competing interpretations and unknowns. The founder checks the sources and judges meaning. Do not add automatic scoring, model calls, outreach or tracking chores. Avoid extra raw copies when a source reference is sufficient.
+
+Use `nami-early-access-review` for participant/product learning and `nami-outreach-learning` for actual outreach confirmations and writing examples. These are separate jobs; run both only when the request needs both.
+
+After product use, read the full available user–Nami interaction rather than interpreting milestones alone. Follow the person's task and expectations across turns: what they asked for, what Nami supplied, corrections, repeated explanations, useful moments and unmet requests. Cite the relevant passages/turns. Inspect the last exchange for an unclear or burdensome next step, while distinguishing explicit dissatisfaction from an ordinary pause, completion or off-app work. A transcript can show where an interaction ended; it does not necessarily explain why. Check turn status/technical evidence before diagnosing a product response as the cause. Use the findings to choose concrete founder assistance or the next product test, recording their contributions separately. Keep exports private and label incomplete coverage.
+
+For recruitment writing examples, record confirmed outreach once and let the agent compare submitted comments with drafts and founder steering. Save original post–reply pairings only for meaningful changes to reasoning, suggestions or voice, including founder-directed draft revisions. Unchanged/minor edits need no new pairing or per-comment comparison record. Preserve provenance and source limitations; never substitute a draft for submitted text. The mandatory capture flags, hashes, status validation and Stop hook were retired November 21, 2026. Preserve existing examples and historical records; do not migrate them merely to strip old bookkeeping.
 
 ## Distinguish friction from failed replies
 
