@@ -46,6 +46,8 @@ Feedback uses its own authenticated, bounded `/api/feedback` route before global
 
 ## Doctor
 
+For local recruitment tooling, use the [recruitment scenario](nami-verification-scenarios.md#local-recruitment-tooling) rather than starting the app or database. Snapshot the installed skills/automation and hash the active checkpoints, reviews, suppression/publication records before changes. Run fixture suites with networking disabled, then deliberately verify real provider reads, actual receipt-backed OP proof, and collection/preparation in isolated copies of the saved checkpoints. Label injected outages separately from real provider failures. Use `engagement_queue.py validate` for a read-only check of the existing pack; it must not write a derived index or republish people. Verify preservation hashes and read back automation configuration. Provider account readiness does not establish a successful thread or complete interval. Noninteractive Keychain success in an unlocked session does not prove a locked-screen run; record that check as pending when the owner defers it. Never weaken global lock settings or make scheduled runs prompt through 1Password.
+
 Before driving, and after an unexpected result, establish these facts:
 
 | Fact | Local proof | Deployed proof |

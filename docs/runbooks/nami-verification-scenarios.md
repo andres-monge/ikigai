@@ -76,6 +76,17 @@ The [active revamp authority](../plans/2026-08-14-claude-feat-revelio-revamp-pla
 | Branding/public origin/share assets | [Rename checklist](nami-rename-release.md) and [public-entry receipt](../evidence/nami-public-entry/verification.md), current focused tests/build plus actual deployed public entry. Local historical receipts do not prove current remote health. |
 | Reporting/private output | Existing reporting suites, explicit target/cohort/participant selection, partial-history truth and enforced `.context/early-access/` registration. Confirm QA excluded from any participant report used as release evidence. |
 
+## Local recruitment tooling
+
+| Change / claim | Required proof |
+|---|---|
+| Provider retry/fallback, parsing or receipt validation | Monitoring and prioritization Python suites with live networking blocked; transient retry and first-failure receipts; auth/quota stop; malformed200, deletion precedence, paired Redlisten hashes, actual OP parent/author proof and publication integration. |
+| Checkpointed source recovery | Resume isolated copies of the current native state/index, with the same timestamp boundaries and distinct provider cursors. Exercise complete/partial recovery, replay/deduplication and missing bodies; preserve historical gaps. Never reset active state for a test. |
+| Credentials or scheduled execution | Noninteractive shared-resolver proof with provider/1Password environment overrides absent, deliberate actual read-only provider requests, exact automation readback. Test actual screen lock only with the owner's participation; otherwise leave pending. No runtime 1Password prompt, plaintext credential files, purchases or global lock-policy changes. |
+| Existing-state preservation | Before/after hashes for checkpoints, reviews, existing packs and suppression/publication records. Validate the existing pack without writes; fixture publication may use fictional people only. Live acquisition tests do not authorize a new founder pack or outreach. |
+
+These are local recruitment checks. They do not establish app, database, OAuth or deployed release readiness; unchanged application suites and rendered product journeys are outside this scenario.
+
 ## Prove the guide itself
 
 After both runbook pages exist, give a fresh read-only agent only `AGENTS.md` and representative UI, persistence, auth/origin, prompt/model, packaging and docs changes. It must find this matrix, select appropriate checks and distinguish local from deployed evidence. Do not write automated tests that mirror prose.
