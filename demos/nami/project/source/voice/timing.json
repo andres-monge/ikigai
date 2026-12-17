@@ -1,188 +1,1139 @@
 [
   {
     "scene": 1,
+    "recording": "scene-01",
     "window": [
       0,
-      8
+      6.333333
     ],
-    "text": "Nami is an AI guide for chasing your curiosity and finding a craft you want to get better at.",
-    "voice": "bf_emma",
-    "language": "en-gb",
-    "modelSpeed": 0.81,
-    "take": "assets/audio/narration/scene-01.wav",
+    "text": "Nami is a guide for chasing your curiosity and finding a craft you want to get better at.",
+    "voice": "founder recording",
+    "take": "assets/audio/narration/human-scene-01.wav",
     "takeStart": 0.24,
-    "takeEnd": 6.945,
-    "cues": [
+    "takeEnd": 5.26,
+    "trimStart": 0.7400000000000004,
+    "words": [
       {
-        "start": 0.413,
-        "end": 4.313,
-        "text": "Nami is an AI guide\nfor chasing your curiosity"
+        "word": " Nami",
+        "start": 0.42,
+        "end": 0.94,
+        "probability": 0.8337130546569824
       },
       {
-        "start": 4.313,
-        "end": 6.825,
-        "text": "and finding a craft\nyou want to get better at."
+        "word": " is",
+        "start": 0.94,
+        "end": 1.18,
+        "probability": 0.9813022017478943
+      },
+      {
+        "word": " a",
+        "start": 1.18,
+        "end": 1.34,
+        "probability": 0.9883882403373718
+      },
+      {
+        "word": " guide",
+        "start": 1.34,
+        "end": 1.52,
+        "probability": 0.9911619424819946
+      },
+      {
+        "word": " for",
+        "start": 1.52,
+        "end": 1.82,
+        "probability": 0.9754010438919067
+      },
+      {
+        "word": " chasing",
+        "start": 1.82,
+        "end": 2.14,
+        "probability": 0.9900570511817932
+      },
+      {
+        "word": " your",
+        "start": 2.14,
+        "end": 2.42,
+        "probability": 0.995650589466095
+      },
+      {
+        "word": " curiosity",
+        "start": 2.42,
+        "end": 2.82,
+        "probability": 0.987159013748169
+      },
+      {
+        "word": " and",
+        "start": 2.82,
+        "end": 3.1,
+        "probability": 0.8379784822463989
+      },
+      {
+        "word": " finding",
+        "start": 3.1,
+        "end": 3.36,
+        "probability": 0.9979769587516785
+      },
+      {
+        "word": " a",
+        "start": 3.36,
+        "end": 3.56,
+        "probability": 0.9526890516281128
+      },
+      {
+        "word": " craft",
+        "start": 3.56,
+        "end": 3.78,
+        "probability": 0.9994785189628601
+      },
+      {
+        "word": " you",
+        "start": 3.78,
+        "end": 4.02,
+        "probability": 0.986868679523468
+      },
+      {
+        "word": " want",
+        "start": 4.02,
+        "end": 4.16,
+        "probability": 0.9955456256866455
+      },
+      {
+        "word": " to",
+        "start": 4.16,
+        "end": 4.3,
+        "probability": 0.9975665807723999
+      },
+      {
+        "word": " get",
+        "start": 4.3,
+        "end": 4.44,
+        "probability": 0.997372031211853
+      },
+      {
+        "word": " better",
+        "start": 4.44,
+        "end": 4.7,
+        "probability": 0.998441755771637
+      },
+      {
+        "word": " at.",
+        "start": 4.7,
+        "end": 5.06,
+        "probability": 0.9927138686180115
+      }
+    ],
+    "baseDuration": 8,
+    "duration": 6.333333,
+    "cues": [
+      {
+        "start": 0.42,
+        "end": 2.82,
+        "text": "Nami is a guide for chasing your curiosity"
+      },
+      {
+        "start": 2.82,
+        "end": 5.06,
+        "text": "and finding a craft you want to get better\nat."
       }
     ]
   },
   {
     "scene": 2,
+    "recording": "scene-02",
     "window": [
-      8,
-      18
+      6.333333,
+      14.766666
     ],
-    "text": "Nami suggests small projects tailored to your interests and situation. You can talk them through and adjust them together.",
-    "voice": "bf_emma",
-    "language": "en-gb",
-    "modelSpeed": 0.82,
-    "take": "assets/audio/narration/scene-02.wav",
-    "takeStart": 8.38,
-    "takeEnd": 16.162,
-    "cues": [
+    "text": "Nami suggests small projects tailored to your interest and situation. You can talk them through and adjust them together.",
+    "voice": "founder recording",
+    "take": "assets/audio/narration/human-scene-02.wav",
+    "takeStart": 6.573333,
+    "takeEnd": 13.733333,
+    "trimStart": 0,
+    "words": [
       {
-        "start": 8.553,
-        "end": 13.528,
-        "text": "Nami suggests small projects tailored\nto your interests and situation."
+        "word": " Nami",
+        "start": 6.573,
+        "end": 7.613,
+        "probability": 0.7542751729488373
       },
       {
-        "start": 13.528,
-        "end": 16.032,
-        "text": "You can talk them through\nand adjust them together."
+        "word": " suggests",
+        "start": 7.613,
+        "end": 7.973,
+        "probability": 0.9669791460037231
+      },
+      {
+        "word": " small",
+        "start": 7.973,
+        "end": 8.373,
+        "probability": 0.9891020655632019
+      },
+      {
+        "word": " projects",
+        "start": 8.373,
+        "end": 8.853,
+        "probability": 0.9953030347824097
+      },
+      {
+        "word": " tailored",
+        "start": 8.853,
+        "end": 9.193,
+        "probability": 0.938269317150116
+      },
+      {
+        "word": " to",
+        "start": 9.193,
+        "end": 9.473,
+        "probability": 0.9964964985847473
+      },
+      {
+        "word": " your",
+        "start": 9.473,
+        "end": 9.593,
+        "probability": 0.9929594993591309
+      },
+      {
+        "word": " interest",
+        "start": 9.593,
+        "end": 9.933,
+        "probability": 0.27171146869659424
+      },
+      {
+        "word": " and",
+        "start": 9.933,
+        "end": 10.173,
+        "probability": 0.9743857979774475
+      },
+      {
+        "word": " situation.",
+        "start": 10.173,
+        "end": 10.673,
+        "probability": 0.9881967902183533
+      },
+      {
+        "word": " You",
+        "start": 11.533,
+        "end": 11.713,
+        "probability": 0.9854236245155334
+      },
+      {
+        "word": " can",
+        "start": 11.713,
+        "end": 11.873,
+        "probability": 0.9985629916191101
+      },
+      {
+        "word": " talk",
+        "start": 11.873,
+        "end": 12.053,
+        "probability": 0.9883214831352234
+      },
+      {
+        "word": " them",
+        "start": 12.053,
+        "end": 12.233,
+        "probability": 0.9918215870857239
+      },
+      {
+        "word": " through",
+        "start": 12.233,
+        "end": 12.473,
+        "probability": 0.9913467764854431
+      },
+      {
+        "word": " and",
+        "start": 12.473,
+        "end": 12.653,
+        "probability": 0.9691506028175354
+      },
+      {
+        "word": " adjust",
+        "start": 12.653,
+        "end": 12.913,
+        "probability": 0.995375394821167
+      },
+      {
+        "word": " them",
+        "start": 12.913,
+        "end": 13.153,
+        "probability": 0.9963122010231018
+      },
+      {
+        "word": " together.",
+        "start": 13.153,
+        "end": 13.533,
+        "probability": 0.9927728772163391
+      }
+    ],
+    "baseDuration": 10,
+    "duration": 8.433333,
+    "cues": [
+      {
+        "start": 6.573,
+        "end": 10.673,
+        "text": "Nami suggests small projects tailored to\nyour interest and situation."
+      },
+      {
+        "start": 11.533,
+        "end": 13.533,
+        "text": "You can talk them through and adjust them\ntogether."
       }
     ]
   },
   {
     "scene": 3,
+    "recording": "scene-03",
     "window": [
-      18,
-      29
+      14.766666,
+      26.899999
     ],
-    "text": "Here, I was curious about AI research. We adapted a beginner walkthrough so I could try the work.",
-    "voice": "bf_emma",
-    "language": "en-gb",
-    "modelSpeed": 0.75,
-    "take": "assets/audio/narration/scene-03.wav",
-    "takeStart": 18.52,
-    "takeEnd": 26.469,
-    "cues": [
+    "text": "Here, it suggested training an AI model because I was curious about AI research. I already had some resources I liked and it adapted the project to them.",
+    "voice": "founder recording",
+    "take": "assets/audio/narration/human-scene-03.wav",
+    "takeStart": 15.006666,
+    "takeEnd": 25.386666,
+    "trimStart": 0,
+    "words": [
       {
-        "start": 18.693,
-        "end": 22.578,
-        "text": "Here, I was curious about AI research."
+        "word": " Here,",
+        "start": 15.007,
+        "end": 16.027,
+        "probability": 0.9233307838439941
       },
       {
-        "start": 22.578,
-        "end": 26.239,
-        "text": "We adapted a beginner walkthrough\nso I could try the work."
+        "word": " it",
+        "start": 16.227,
+        "end": 16.287,
+        "probability": 0.9822158813476562
+      },
+      {
+        "word": " suggested",
+        "start": 16.287,
+        "end": 16.587,
+        "probability": 0.9962273836135864
+      },
+      {
+        "word": " training",
+        "start": 16.587,
+        "end": 17.087,
+        "probability": 0.9907346963882446
+      },
+      {
+        "word": " an",
+        "start": 17.087,
+        "end": 17.367,
+        "probability": 0.7347469329833984
+      },
+      {
+        "word": " AI",
+        "start": 17.367,
+        "end": 17.747,
+        "probability": 0.9852285385131836
+      },
+      {
+        "word": " model",
+        "start": 17.747,
+        "end": 18.067,
+        "probability": 0.991571307182312
+      },
+      {
+        "word": " because",
+        "start": 18.067,
+        "end": 18.527,
+        "probability": 0.8672844767570496
+      },
+      {
+        "word": " I",
+        "start": 18.527,
+        "end": 18.687,
+        "probability": 0.9843465089797974
+      },
+      {
+        "word": " was",
+        "start": 18.687,
+        "end": 18.807,
+        "probability": 0.9991587400436401
+      },
+      {
+        "word": " curious",
+        "start": 18.807,
+        "end": 19.067,
+        "probability": 0.9984525442123413
+      },
+      {
+        "word": " about",
+        "start": 19.067,
+        "end": 19.407,
+        "probability": 0.9977867603302002
+      },
+      {
+        "word": " AI",
+        "start": 19.407,
+        "end": 19.787,
+        "probability": 0.9912126660346985
+      },
+      {
+        "word": " research.",
+        "start": 19.787,
+        "end": 20.187,
+        "probability": 0.9924452900886536
+      },
+      {
+        "word": " I",
+        "start": 20.947,
+        "end": 21.107,
+        "probability": 0.9951590895652771
+      },
+      {
+        "word": " already",
+        "start": 21.107,
+        "end": 21.347,
+        "probability": 0.9803802371025085
+      },
+      {
+        "word": " had",
+        "start": 21.347,
+        "end": 21.627,
+        "probability": 0.9925748109817505
+      },
+      {
+        "word": " some",
+        "start": 21.627,
+        "end": 21.827,
+        "probability": 0.9924628734588623
+      },
+      {
+        "word": " resources",
+        "start": 21.827,
+        "end": 22.347,
+        "probability": 0.9877861738204956
+      },
+      {
+        "word": " I",
+        "start": 22.347,
+        "end": 22.587,
+        "probability": 0.9799126386642456
+      },
+      {
+        "word": " liked",
+        "start": 22.587,
+        "end": 22.867,
+        "probability": 0.8860096335411072
+      },
+      {
+        "word": " and",
+        "start": 22.867,
+        "end": 23.587,
+        "probability": 0.6638129949569702
+      },
+      {
+        "word": " it",
+        "start": 23.587,
+        "end": 23.707,
+        "probability": 0.9534090757369995
+      },
+      {
+        "word": " adapted",
+        "start": 23.707,
+        "end": 24.067,
+        "probability": 0.5862109065055847
+      },
+      {
+        "word": " the",
+        "start": 24.067,
+        "end": 24.287,
+        "probability": 0.9837595224380493
+      },
+      {
+        "word": " project",
+        "start": 24.287,
+        "end": 24.607,
+        "probability": 0.9984732270240784
+      },
+      {
+        "word": " to",
+        "start": 24.607,
+        "end": 24.847,
+        "probability": 0.6453314423561096
+      },
+      {
+        "word": " them.",
+        "start": 24.847,
+        "end": 25.187,
+        "probability": 0.9851939082145691
+      }
+    ],
+    "baseDuration": 11,
+    "duration": 12.133333,
+    "cues": [
+      {
+        "start": 15.007,
+        "end": 18.067,
+        "text": "Here, it suggested training an AI model"
+      },
+      {
+        "start": 18.067,
+        "end": 20.187,
+        "text": "because I was curious about AI research."
+      },
+      {
+        "start": 20.947,
+        "end": 22.867,
+        "text": "I already had some resources I liked"
+      },
+      {
+        "start": 22.867,
+        "end": 25.187,
+        "text": "and it adapted the project to them."
       }
     ]
   },
   {
     "scene": 4,
+    "recording": "scene-04a",
     "window": [
-      29,
-      35
+      26.899999,
+      43.766666
     ],
-    "text": "The guidance continues after you try it.",
-    "voice": "bf_emma",
-    "language": "en-gb",
-    "modelSpeed": 0.86,
-    "take": "assets/audio/narration/scene-04.wav",
-    "takeStart": 29.47,
-    "takeEnd": 32.197,
+    "text": "It helps you as you do the project, and once you're done, it helps you understand what gave you energy and what drained it, and whether you actually want to keep exploring.",
+    "voice": "founder recording",
+    "take": "assets/audio/narration/human-scene-04a.wav",
+    "takeStart": 27.139999,
+    "takeEnd": 35.539999,
+    "trimStart": 0.27999999999999975,
+    "words": [
+      {
+        "word": " It",
+        "start": 27.32,
+        "end": 27.76,
+        "probability": 0.7962737083435059
+      },
+      {
+        "word": " helps",
+        "start": 27.76,
+        "end": 27.98,
+        "probability": 0.9875267148017883
+      },
+      {
+        "word": " you",
+        "start": 27.98,
+        "end": 28.24,
+        "probability": 0.9877298474311829
+      },
+      {
+        "word": " as",
+        "start": 28.24,
+        "end": 28.38,
+        "probability": 0.9544604420661926
+      },
+      {
+        "word": " you",
+        "start": 28.38,
+        "end": 28.5,
+        "probability": 0.9974640607833862
+      },
+      {
+        "word": " do",
+        "start": 28.5,
+        "end": 28.62,
+        "probability": 0.9939782619476318
+      },
+      {
+        "word": " the",
+        "start": 28.62,
+        "end": 28.76,
+        "probability": 0.9913421273231506
+      },
+      {
+        "word": " project,",
+        "start": 28.76,
+        "end": 29.14,
+        "probability": 0.9962852001190186
+      },
+      {
+        "word": " and",
+        "start": 29.5,
+        "end": 29.52,
+        "probability": 0.978950023651123
+      },
+      {
+        "word": " once",
+        "start": 29.52,
+        "end": 29.76,
+        "probability": 0.9904544949531555
+      },
+      {
+        "word": " you're",
+        "start": 29.76,
+        "end": 29.98,
+        "probability": 0.949895441532135
+      },
+      {
+        "word": " done,",
+        "start": 29.98,
+        "end": 30.18,
+        "probability": 0.9987406134605408
+      },
+      {
+        "word": " it",
+        "start": 30.34,
+        "end": 30.36,
+        "probability": 0.9765543937683105
+      },
+      {
+        "word": " helps",
+        "start": 30.36,
+        "end": 30.58,
+        "probability": 0.993478536605835
+      },
+      {
+        "word": " you",
+        "start": 30.58,
+        "end": 30.78,
+        "probability": 0.9918534159660339
+      },
+      {
+        "word": " understand",
+        "start": 30.78,
+        "end": 31.18,
+        "probability": 0.9934229254722595
+      },
+      {
+        "word": " what",
+        "start": 31.18,
+        "end": 31.36,
+        "probability": 0.9935063123703003
+      },
+      {
+        "word": " gave",
+        "start": 31.36,
+        "end": 31.56,
+        "probability": 0.9916663765907288
+      },
+      {
+        "word": " you",
+        "start": 31.56,
+        "end": 31.74,
+        "probability": 0.993473470211029
+      },
+      {
+        "word": " energy",
+        "start": 31.74,
+        "end": 31.98,
+        "probability": 0.9804369807243347
+      },
+      {
+        "word": " and",
+        "start": 31.98,
+        "end": 32.36,
+        "probability": 0.7900072932243347
+      },
+      {
+        "word": " what",
+        "start": 32.36,
+        "end": 32.54,
+        "probability": 0.9931216835975647
+      },
+      {
+        "word": " drained",
+        "start": 32.54,
+        "end": 32.84,
+        "probability": 0.9876344799995422
+      },
+      {
+        "word": " it,",
+        "start": 32.84,
+        "end": 33.16,
+        "probability": 0.9868124127388
+      },
+      {
+        "word": " and",
+        "start": 33.26,
+        "end": 33.36,
+        "probability": 0.9768351316452026
+      },
+      {
+        "word": " whether",
+        "start": 33.36,
+        "end": 33.56,
+        "probability": 0.9879174828529358
+      },
+      {
+        "word": " you",
+        "start": 33.56,
+        "end": 33.88,
+        "probability": 0.997073769569397
+      },
+      {
+        "word": " actually",
+        "start": 33.88,
+        "end": 34.18,
+        "probability": 0.9807947278022766
+      },
+      {
+        "word": " want",
+        "start": 34.18,
+        "end": 34.46,
+        "probability": 0.9962120056152344
+      },
+      {
+        "word": " to",
+        "start": 34.46,
+        "end": 34.68,
+        "probability": 0.9988551139831543
+      },
+      {
+        "word": " keep",
+        "start": 34.68,
+        "end": 34.84,
+        "probability": 0.9983989596366882
+      },
+      {
+        "word": " exploring.",
+        "start": 34.84,
+        "end": 35.34,
+        "probability": 0.9992691874504089
+      }
+    ],
+    "baseDuration": 19,
+    "duration": 16.866667,
     "cues": [
       {
-        "start": 29.61,
-        "end": 32.087,
-        "text": "The guidance continues after you try it."
+        "start": 27.32,
+        "end": 29.14,
+        "text": "It helps you as you do the project,"
+      },
+      {
+        "start": 29.5,
+        "end": 31.18,
+        "text": "and once you're done, it helps you\nunderstand"
+      },
+      {
+        "start": 31.18,
+        "end": 33.16,
+        "text": "what gave you energy and what drained it,"
+      },
+      {
+        "start": 33.26,
+        "end": 35.34,
+        "text": "and whether you actually want to keep\nexploring."
       }
     ]
   },
   {
     "scene": 5,
+    "recording": "scene-04b",
     "window": [
-      35,
-      46
+      43.766666,
+      54.299999
     ],
-    "text": "Bring back what happened. Nami helps you understand what drew you in, and whether you want to keep exploring.",
-    "voice": "bf_emma",
-    "language": "en-gb",
-    "modelSpeed": 0.82,
-    "take": "assets/audio/narration/scene-05.wav",
-    "takeStart": 35.3,
-    "takeEnd": 41.812,
-    "cues": [
+    "text": "If you want to try something different, it'll help you change paths and explore those through side projects as well.",
+    "voice": "founder recording",
+    "take": "assets/audio/narration/human-scene-04b.wav",
+    "takeStart": 44.006666,
+    "takeEnd": 49.866666,
+    "trimStart": 0,
+    "words": [
       {
-        "start": 35.444,
-        "end": 37.394,
-        "text": "Bring back what happened."
+        "word": " If",
+        "start": 44.007,
+        "end": 44.627,
+        "probability": 0.9174444079399109
       },
       {
-        "start": 37.394,
-        "end": 39.734,
-        "text": "Nami helps you understand\nwhat drew you in,"
+        "word": " you",
+        "start": 44.627,
+        "end": 44.747,
+        "probability": 0.9982661604881287
       },
       {
-        "start": 39.734,
-        "end": 41.712,
-        "text": "and whether you want to keep exploring."
+        "word": " want",
+        "start": 44.747,
+        "end": 44.907,
+        "probability": 0.9796050786972046
+      },
+      {
+        "word": " to",
+        "start": 44.907,
+        "end": 45.047,
+        "probability": 0.9978905320167542
+      },
+      {
+        "word": " try",
+        "start": 45.047,
+        "end": 45.267,
+        "probability": 0.9980582594871521
+      },
+      {
+        "word": " something",
+        "start": 45.267,
+        "end": 45.547,
+        "probability": 0.9968540072441101
+      },
+      {
+        "word": " different,",
+        "start": 45.547,
+        "end": 46.007,
+        "probability": 0.9966883063316345
+      },
+      {
+        "word": " it'll",
+        "start": 46.247,
+        "end": 46.387,
+        "probability": 0.7772131860256195
+      },
+      {
+        "word": " help",
+        "start": 46.387,
+        "end": 46.567,
+        "probability": 0.9987922310829163
+      },
+      {
+        "word": " you",
+        "start": 46.567,
+        "end": 46.767,
+        "probability": 0.9972795844078064
+      },
+      {
+        "word": " change",
+        "start": 46.767,
+        "end": 46.987,
+        "probability": 0.9886494874954224
+      },
+      {
+        "word": " paths",
+        "start": 46.987,
+        "end": 47.347,
+        "probability": 0.9812561869621277
+      },
+      {
+        "word": " and",
+        "start": 47.347,
+        "end": 47.527,
+        "probability": 0.9505184888839722
+      },
+      {
+        "word": " explore",
+        "start": 47.527,
+        "end": 47.887,
+        "probability": 0.9948258996009827
+      },
+      {
+        "word": " those",
+        "start": 47.887,
+        "end": 48.167,
+        "probability": 0.9860653877258301
+      },
+      {
+        "word": " through",
+        "start": 48.167,
+        "end": 48.427,
+        "probability": 0.9833636283874512
+      },
+      {
+        "word": " side",
+        "start": 48.427,
+        "end": 48.707,
+        "probability": 0.9939711093902588
+      },
+      {
+        "word": " projects",
+        "start": 48.707,
+        "end": 49.147,
+        "probability": 0.9392289519309998
+      },
+      {
+        "word": " as",
+        "start": 49.147,
+        "end": 49.407,
+        "probability": 0.9587149024009705
+      },
+      {
+        "word": " well.",
+        "start": 49.407,
+        "end": 49.667,
+        "probability": 0.9985760450363159
       }
-    ]
-  },
-  {
-    "scene": 6,
-    "window": [
-      46,
-      54
     ],
-    "text": "With Nami you get a personalized companion to guide you every step of the way as you follow your curiosity.",
-    "voice": "bf_emma",
-    "language": "en-gb",
-    "modelSpeed": 0.83,
-    "take": "assets/audio/narration/scene-06.wav",
-    "takeStart": 46.12,
-    "takeEnd": 53.295,
+    "baseDuration": 12,
+    "duration": 10.533333,
     "cues": [
       {
-        "start": 46.243,
-        "end": 49.093,
-        "text": "With Nami you get\na personalized companion"
+        "start": 44.007,
+        "end": 46.007,
+        "text": "If you want to try something different,"
       },
       {
-        "start": 49.093,
-        "end": 51.418,
-        "text": "to guide you every step of the way"
+        "start": 46.247,
+        "end": 47.347,
+        "text": "it'll help you change paths"
       },
       {
-        "start": 51.418,
-        "end": 53.175,
-        "text": "as you follow your curiosity."
+        "start": 47.347,
+        "end": 49.667,
+        "text": "and explore those through side projects as\nwell."
       }
     ]
   },
   {
     "scene": 7,
+    "recording": "scene-07",
     "window": [
-      54,
-      60
+      54.299999,
+      66.933332
     ],
-    "text": "Find a craft you enjoy practising—not just the rewards of being good at it.",
-    "voice": "bf_emma",
-    "language": "en-gb",
-    "modelSpeed": 0.84,
-    "take": "assets/audio/narration/scene-07.wav",
-    "takeStart": 54.13,
-    "takeEnd": 59.183,
-    "cues": [
+    "text": "With Nami you get a personalized companion to guide you every step of the way as you follow your curiosity. Find a craft you actually enjoy practicing, not just the rewards of being good at it.",
+    "voice": "founder recording",
+    "take": "assets/audio/narration/human-scene-07.wav",
+    "takeStart": 54.539999,
+    "takeEnd": 65.599999,
+    "trimStart": 0,
+    "words": [
       {
-        "start": 54.295,
-        "end": 56.82,
-        "text": "Find a craft you enjoy practising—"
+        "word": " With",
+        "start": 54.54,
+        "end": 55.4,
+        "probability": 0.8800040483474731
       },
       {
-        "start": 56.82,
-        "end": 59.073,
-        "text": "not just the rewards\nof being good at it."
+        "word": " Nami",
+        "start": 55.4,
+        "end": 55.62,
+        "probability": 0.6351862549781799
+      },
+      {
+        "word": " you",
+        "start": 55.62,
+        "end": 55.84,
+        "probability": 0.7094709277153015
+      },
+      {
+        "word": " get",
+        "start": 55.84,
+        "end": 56.04,
+        "probability": 0.9767564535140991
+      },
+      {
+        "word": " a",
+        "start": 56.04,
+        "end": 56.28,
+        "probability": 0.957935094833374
+      },
+      {
+        "word": " personalized",
+        "start": 56.28,
+        "end": 56.74,
+        "probability": 0.7645160555839539
+      },
+      {
+        "word": " companion",
+        "start": 56.74,
+        "end": 57.28,
+        "probability": 0.9878345727920532
+      },
+      {
+        "word": " to",
+        "start": 57.28,
+        "end": 57.58,
+        "probability": 0.9725632667541504
+      },
+      {
+        "word": " guide",
+        "start": 57.58,
+        "end": 57.76,
+        "probability": 0.9975460171699524
+      },
+      {
+        "word": " you",
+        "start": 57.76,
+        "end": 57.94,
+        "probability": 0.994175374507904
+      },
+      {
+        "word": " every",
+        "start": 57.94,
+        "end": 58.22,
+        "probability": 0.9951440095901489
+      },
+      {
+        "word": " step",
+        "start": 58.22,
+        "end": 58.44,
+        "probability": 0.9980375170707703
+      },
+      {
+        "word": " of",
+        "start": 58.44,
+        "end": 58.6,
+        "probability": 0.9940991401672363
+      },
+      {
+        "word": " the",
+        "start": 58.6,
+        "end": 58.7,
+        "probability": 0.9920185208320618
+      },
+      {
+        "word": " way",
+        "start": 58.7,
+        "end": 58.92,
+        "probability": 0.9795557856559753
+      },
+      {
+        "word": " as",
+        "start": 58.92,
+        "end": 59.02,
+        "probability": 0.9705572724342346
+      },
+      {
+        "word": " you",
+        "start": 59.02,
+        "end": 59.16,
+        "probability": 0.9969596862792969
+      },
+      {
+        "word": " follow",
+        "start": 59.16,
+        "end": 59.32,
+        "probability": 0.9978629946708679
+      },
+      {
+        "word": " your",
+        "start": 59.32,
+        "end": 59.56,
+        "probability": 0.9928262233734131
+      },
+      {
+        "word": " curiosity.",
+        "start": 59.56,
+        "end": 60.12,
+        "probability": 0.9990251064300537
+      },
+      {
+        "word": " Find",
+        "start": 60.82,
+        "end": 61.16,
+        "probability": 0.9830697774887085
+      },
+      {
+        "word": " a",
+        "start": 61.16,
+        "end": 61.3,
+        "probability": 0.9295669198036194
+      },
+      {
+        "word": " craft",
+        "start": 61.3,
+        "end": 61.54,
+        "probability": 0.99839848279953
+      },
+      {
+        "word": " you",
+        "start": 61.54,
+        "end": 61.8,
+        "probability": 0.9524919390678406
+      },
+      {
+        "word": " actually",
+        "start": 61.8,
+        "end": 62.28,
+        "probability": 0.9528226852416992
+      },
+      {
+        "word": " enjoy",
+        "start": 62.28,
+        "end": 62.6,
+        "probability": 0.9894166588783264
+      },
+      {
+        "word": " practicing,",
+        "start": 62.6,
+        "end": 63.1,
+        "probability": 0.9163258671760559
+      },
+      {
+        "word": " not",
+        "start": 63.38,
+        "end": 63.52,
+        "probability": 0.9956358075141907
+      },
+      {
+        "word": " just",
+        "start": 63.52,
+        "end": 63.76,
+        "probability": 0.9966667294502258
+      },
+      {
+        "word": " the",
+        "start": 63.76,
+        "end": 63.96,
+        "probability": 0.9878857135772705
+      },
+      {
+        "word": " rewards",
+        "start": 63.96,
+        "end": 64.32,
+        "probability": 0.9962877035140991
+      },
+      {
+        "word": " of",
+        "start": 64.32,
+        "end": 64.58,
+        "probability": 0.9970173835754395
+      },
+      {
+        "word": " being",
+        "start": 64.58,
+        "end": 64.74,
+        "probability": 0.9975470900535583
+      },
+      {
+        "word": " good",
+        "start": 64.74,
+        "end": 64.96,
+        "probability": 0.9981712102890015
+      },
+      {
+        "word": " at",
+        "start": 64.96,
+        "end": 65.1,
+        "probability": 0.9948744177818298
+      },
+      {
+        "word": " it.",
+        "start": 65.1,
+        "end": 65.4,
+        "probability": 0.9921614527702332
+      }
+    ],
+    "baseDuration": 6,
+    "duration": 12.633333,
+    "cues": [
+      {
+        "start": 54.54,
+        "end": 57.28,
+        "text": "With Nami you get a personalized companion"
+      },
+      {
+        "start": 57.28,
+        "end": 58.92,
+        "text": "to guide you every step of the way"
+      },
+      {
+        "start": 58.92,
+        "end": 60.12,
+        "text": "as you follow your curiosity."
+      },
+      {
+        "start": 60.82,
+        "end": 63.1,
+        "text": "Find a craft you actually enjoy\npracticing,"
+      },
+      {
+        "start": 63.38,
+        "end": 65.4,
+        "text": "not just the rewards of being good at it."
       }
     ]
   }

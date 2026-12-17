@@ -121,3 +121,15 @@ html, body { margin: 0; background: #f6f2e8; color: var(--ink); font-family: Man
 #nami-shot-5 .report { top: 246px; right: 175px; }
 #nami-shot-5 .reflection { top: 515px; }
 #nami-shot-6 .preference { right: 175px; }
+
+/* Updated demo: readable resource links and the teaching exploration. */
+#nami-shot-1 .hero-question {font-size:94px;line-height:1.13;letter-spacing:-4px;top:185px;}
+.resource-link {display:inline-block;font-size:30px;letter-spacing:-.7px;color:#267b75;text-decoration:underline;margin-top:8px;}
+.draft {white-space:pre-line;font-size:32px;letter-spacing:-.9px;}
+#nami-shot-3 .reply {top:365px;}
+#nami-shot-3 .experiment p {font-size:61px;letter-spacing:-2.2px;}
+#nami-shot-4 .assistant p, #nami-shot-5 .assistant p {font-size:48px;letter-spacing:-1.6px;}
+#nami-shot-4 .user, #nami-shot-5 .user {font-size:43px;letter-spacing:-1.5px;}
+#nami-shot-5 .lesson p {font-size:58px;letter-spacing:-2px;}
+
+.end-copy span {position:absolute;left:0;right:0;}

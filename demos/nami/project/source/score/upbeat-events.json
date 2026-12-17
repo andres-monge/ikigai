@@ -1,0 +1,266 @@
+{
+  "bpm": 114,
+  "duration": 66.933332,
+  "foley": [
+    {
+      "time": 9.9335,
+      "kind": "keystroke",
+      "gain": 0.05217326127655622
+    },
+    {
+      "time": 10.0,
+      "kind": "keystroke",
+      "gain": 0.049220786110167176
+    },
+    {
+      "time": 10.0666,
+      "kind": "keystroke",
+      "gain": 0.035485826411137227
+    },
+    {
+      "time": 10.1151,
+      "kind": "keystroke",
+      "gain": 0.041986142780476056
+    },
+    {
+      "time": 10.1817,
+      "kind": "keystroke",
+      "gain": 0.0528872534420331
+    },
+    {
+      "time": 10.3304,
+      "kind": "keystroke",
+      "gain": 0.05399470542737753
+    },
+    {
+      "time": 10.3969,
+      "kind": "keystroke",
+      "gain": 0.0417431960285755
+    },
+    {
+      "time": 10.5456,
+      "kind": "keystroke",
+      "gain": 0.05705576168159038
+    },
+    {
+      "time": 10.6122,
+      "kind": "keystroke",
+      "gain": 0.041455607509652374
+    },
+    {
+      "time": 10.6787,
+      "kind": "keystroke",
+      "gain": 0.0529175000212814
+    },
+    {
+      "time": 11.0694,
+      "kind": "keystroke",
+      "gain": 0.0522634524819634
+    },
+    {
+      "time": 11.1224,
+      "kind": "keystroke",
+      "gain": 0.035929355253074176
+    },
+    {
+      "time": 11.1611,
+      "kind": "keystroke",
+      "gain": 0.041638750752358185
+    },
+    {
+      "time": 11.2142,
+      "kind": "keystroke",
+      "gain": 0.05504841989916316
+    },
+    {
+      "time": 11.3327,
+      "kind": "keystroke",
+      "gain": 0.04156257852928778
+    },
+    {
+      "time": 11.3858,
+      "kind": "keystroke",
+      "gain": 0.05587623502442457
+    },
+    {
+      "time": 11.4388,
+      "kind": "keystroke",
+      "gain": 0.04453944056039362
+    },
+    {
+      "time": 11.4775,
+      "kind": "keystroke",
+      "gain": 0.057525752428054945
+    },
+    {
+      "time": 11.5306,
+      "kind": "keystroke",
+      "gain": 0.04517131063195669
+    },
+    {
+      "time": 11.5836,
+      "kind": "keystroke",
+      "gain": 0.05696019837911673
+    },
+    {
+      "time": 11.6367,
+      "kind": "keystroke",
+      "gain": 0.03702301298566415
+    },
+    {
+      "time": 11.6897,
+      "kind": "keystroke",
+      "gain": 0.054326475220370395
+    },
+    {
+      "time": 11.8083,
+      "kind": "keystroke",
+      "gain": 0.05108282014849661
+    },
+    {
+      "time": 11.8613,
+      "kind": "keystroke",
+      "gain": 0.04701617210087154
+    },
+    {
+      "time": 11.9,
+      "kind": "keystroke",
+      "gain": 0.049692613837427124
+    },
+    {
+      "time": 11.9531,
+      "kind": "keystroke",
+      "gain": 0.057428966992044105
+    },
+    {
+      "time": 11.9917,
+      "kind": "keystroke",
+      "gain": 0.05476980276478263
+    },
+    {
+      "time": 12.0448,
+      "kind": "keystroke",
+      "gain": 0.057401080630377646
+    },
+    {
+      "time": 12.0979,
+      "kind": "keystroke",
+      "gain": 0.03732003607298144
+    },
+    {
+      "time": 12.1509,
+      "kind": "keystroke",
+      "gain": 0.037040481071561215
+    },
+    {
+      "time": 12.204,
+      "kind": "keystroke",
+      "gain": 0.0480866411874576
+    },
+    {
+      "time": 12.257,
+      "kind": "keystroke",
+      "gain": 0.03866230873550076
+    },
+    {
+      "time": 12.3101,
+      "kind": "keystroke",
+      "gain": 0.04563916017017648
+    },
+    {
+      "time": 12.3632,
+      "kind": "keystroke",
+      "gain": 0.03865327983357671
+    },
+    {
+      "time": 12.4897,
+      "kind": "keystroke",
+      "gain": 0.06
+    },
+    {
+      "time": 13.0041,
+      "kind": "send click",
+      "gain": 0.085
+    },
+    {
+      "time": 0.8312,
+      "kind": "camera/card movement",
+      "gain": 0.022
+    },
+    {
+      "time": 9.0657,
+      "kind": "camera/card movement",
+      "gain": 0.022
+    },
+    {
+      "time": 13.1643,
+      "kind": "message arrival",
+      "gain": 0.025
+    },
+    {
+      "time": 15.7815,
+      "kind": "message arrival",
+      "gain": 0.025
+    },
+    {
+      "time": 20.9105,
+      "kind": "camera/card movement",
+      "gain": 0.022
+    },
+    {
+      "time": 21.076,
+      "kind": "learning card",
+      "gain": 0.025
+    },
+    {
+      "time": 27.6102,
+      "kind": "message arrival",
+      "gain": 0.025
+    },
+    {
+      "time": 30.6284,
+      "kind": "message arrival",
+      "gain": 0.025
+    },
+    {
+      "time": 34.8895,
+      "kind": "message arrival",
+      "gain": 0.025
+    },
+    {
+      "time": 38.4404,
+      "kind": "message arrival",
+      "gain": 0.025
+    },
+    {
+      "time": 30.2733,
+      "kind": "camera/card movement",
+      "gain": 0.022
+    },
+    {
+      "time": 44.3811,
+      "kind": "message arrival",
+      "gain": 0.025
+    },
+    {
+      "time": 46.5756,
+      "kind": "message arrival",
+      "gain": 0.025
+    },
+    {
+      "time": 48.3311,
+      "kind": "camera/card movement",
+      "gain": 0.022
+    },
+    {
+      "time": 48.9456,
+      "kind": "next project card",
+      "gain": 0.025
+    },
+    {
+      "time": 54.4263,
+      "kind": "camera/card movement",
+      "gain": 0.022
+    }
+  ]
+}

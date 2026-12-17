@@ -1,34 +1,45 @@
 <template>
-  <div id="root" data-composition-id="scene-4" data-width="1920" data-height="1080" data-duration="6" style="position:absolute;inset:0">
-    <div id="nami-shot-4" class="set returning">
-      <div class="backdrop"></div>
-      <div class="rig" data-layout-allow-overflow><div class="window" data-layout-allow-overflow><div class="bar" data-layout-allow-overflow><div class="brand "><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+ <div id="root" data-composition-id="scene-4" data-width="1920" data-height="1080" data-duration="16.866667" style="position:absolute;inset:0">
+  <div id="nami-shot-4" class="set returning"><div class="backdrop"></div>
+   <div class="rig" data-layout-allow-overflow><div class="window" data-layout-allow-overflow>
+    <div class="bar"><div class="brand"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <circle cx="12" cy="12" r="10" fill="none" stroke="#4DB6AC" stroke-width="2"/>
   <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#4DB6AC"/>
-</svg><span>Nami</span></div><div class="tabs"><span>Chat</span><span>Your Map</span></div></div><div class="brief experiment"><div class="brief-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 2.5H14l4.5 4.7v14.3h-13zM14 2.5v5h4.5M9 12.5h6M9 16.5h6"/></svg><span>Your experiment</span></div><p>Compare the model<br><span class="underline">before and after</span> training.</p></div><div class="composer"><span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span><div class="input"><span class="placeholder">Message Nami</span></div><span class="send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-7 7 7-7 7 7"/></svg></span></div><div class="user finish"><p>I’ve finished the walkthrough.</p></div><div class="timecue">After trying it…</div></div></div>
-      
-    </div>
+</svg><span>Nami</span></div><div class="tabs"><span>Chat</span><span>Your Map</span></div></div>
+    <div class="during"><div class="user help-question" data-hold="reading"><p>What should I compare?</p></div><div class="assistant help-answer" data-hold="reading"><div class="byline"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" fill="none" stroke="#4DB6AC" stroke-width="2"/>
+  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#4DB6AC"/>
+</svg><b>Nami</b></div><p>Try the same prompt before<br>and after training.</p></div></div><div class="after"><div class="timecue">After trying it…</div><div class="user report" data-hold="reading"><p>Finished. Training the model<br>wasn’t that interesting.</p></div><div class="assistant reflection" data-hold="reading"><div class="byline"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" fill="none" stroke="#4DB6AC" stroke-width="2"/>
+  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#4DB6AC"/>
+</svg><b>Nami</b></div><p>Was there anything you did enjoy?</p></div><div class="user discovery" data-hold="reading"><p>Explaining how it worked to a friend.</p></div></div>
+   </div></div>
   </div>
-  <script>
-    (function () {
-      const tl = gsap.timeline({paused: true});
-      const el = (selector) => "#nami-shot-4 " + selector;
-      const set = (selector, values, time = 0) => tl.set(el(selector), values, time);
-      const move = (selector, values, time) => tl.to(el(selector), values, time);
-      
-      set(".rig", {x:-304,y:-312,scale:1.32});
-      set(".composer", {opacity:0});
-      set(".timecue", {opacity:0,y:10});
-      set(".finish", {opacity:0,y:20});
-      move(".brief", {opacity:0,y:-35,duration:.28,ease:"power2.in"}, 0);
-      move(".rig", {x:0,y:0,scale:1,duration:.65,ease:"power3.inOut"}, .12);
-      move(".timecue", {opacity:1,y:0,duration:.42,ease:"power3.out"}, .68);
-      move(".composer", {opacity:1,duration:.4}, .75);
-      move(".finish", {opacity:1,y:0,duration:.4,ease:"power3.out"}, 2.52);
-      
-      tl.set({}, {}, 6);
-      window.__timelines = window.__timelines || {};
-      window.__timelines["scene-4"] = tl;
-    })();
-  </script>
+ </div>
+ <script>
+ (function () {
+ const tl = gsap.timeline({paused:true});
+ const el = selector => selector.split(",").map(part => "#nami-shot-4 " + part.trim()).join(",");
+      const sceneScale = 0.887719316;
+      const set = (selector, values, time=0) => tl.set(el(selector), values, time*sceneScale);
+      const move = (selector, values, time) => tl.to(el(selector), {...values, duration: values.duration*sceneScale}, time*sceneScale);
+ set(".after", {opacity:0});
+ set(".help-question", {top:165});set(".help-answer", {top:345,opacity:0,y:12});
+ move(".help-answer", {opacity:1,y:0,duration:.35}, .8);
+ move(".during", {opacity:0,duration:.35}, 3.8);
+ move(".after", {opacity:1,duration:.45}, 4.2);
+ set(".timecue", {top:140});set(".report", {top:226});
+ set(".reflection", {top:450,opacity:0,y:14});
+ set(".discovery", {top:615,opacity:0,y:14});
+ move(".reflection", {opacity:1,y:0,duration:.4}, 9.0);
+ move(".discovery", {opacity:1,y:0,duration:.4}, 13.0);
+ move(".rig", {x:-145,y:-150,scale:1.15,duration:.7,ease:"power3.inOut"}, 8.3);
+ move(".report, .reflection, .timecue", {opacity:0,y:-25,duration:.4}, 17.4);
+ move(".discovery", {top:155,duration:.7,ease:"power3.inOut"}, 17.4);
+ move(".rig", {x:0,y:0,scale:1,duration:.7,ease:"power3.inOut"}, 17.4);
+ tl.set({}, {}, 16.866667);
+ window.__timelines = window.__timelines || {};
+ window.__timelines["scene-4"] = tl;
+ })();
+ </script>
 </template>

@@ -1,19 +1,19 @@
 # Nami · Chase your curiosity
 
-A 60-second, 1920 × 1080 HyperFrames film at 30 fps. The dialogue is a condensed reconstruction of real Nami sessions. The experiment was tried. Talking to potential users is the proposed next project.
+A 66.933-second, 1920 × 1080 HyperFrames film at 30 fps, narrated by the founder. The AI-project setup is adapted from the earlier demo; the reflection and teaching example are an illustrative exchange written for this edit.
 
 ## Edit the film
 
-The seven files in `compositions/` run in order at 0, 8, 18, 29, 35, 46 and 54 seconds. Each contains the visible copy, camera positions and seekable animation for that scene. `assets/style.css` sets the typography, colours and UI geometry. The master timeline and the three audio faders are in `index.html`. A volume envelope dips the score under “beginner walkthrough.”
+Six mounted compositions run at 0, 6.333, 14.767, 26.900, 43.767 and 54.300 seconds. They retain the source names `scene-1` through `scene-5` and `scene-7`; the unused scene six has been removed. Each mounted file contains visible copy, camera positions and seekable animation. `assets/style.css` sets typography, colours and UI geometry. `index.html` holds the master timeline and three audio faders.
 
-- [Approved spoken script](source/voice/script.txt) and [wording, cues and take positions](source/voice/timing.json). Scene six uses the final personalized-companion line.
-- [Narration and voice credits](source/voice/README.md). Seven editable takes and the combined voice stem are in `assets/audio/narration/`.
-- [Music and effects](source/score/README.md). The score, separate stems, event list and synthesis source are included.
-- [English captions](source/voice/captions.srt) are selectable in the exported MP4. [Adapted source dialogue](source/clean-dialogue.json) records the example used on screen.
+- [Spoken script](source/voice/script.txt), [word timings and take positions](source/voice/timing.json), and [recording notes](source/voice/README.md).
+- [Music and interface sounds](source/score/README.md): an original 114 BPM sampled score with speech ducking and 52 synchronized Foley events.
+- [Selectable English captions](source/voice/captions.srt), retimed to the actual voice recordings.
+- [Adapted dialogue](source/clean-dialogue.json), including the illustrative teaching path and lesson project.
 
 ## Render locally
 
-Install Node.js 24, Python 3 and FFmpeg (including ffprobe). Run `npm install` in this directory to install HyperFrames 0.10.2. The fonts, recorded narration and music are included. Generating new narration takes requires the voice model linked above.
+Install Node.js 24, Python 3 and FFmpeg (including ffprobe). Run `npm install` in this directory to install HyperFrames 0.10.2. The fonts, recorded narration and music are included. The current voice recordings and score are included; rendering requires no speech model. Regenerating the sampled score additionally requires macOS and Swift.
 
 Run from this directory. The launcher binds the project HTTP listener to the approved origin `http://127.0.0.1:5174`. Run each command after the previous one finishes with port 5174 available.
 
@@ -25,7 +25,7 @@ node source/export/hyperframes.mjs render --fps 30 --quality delivery --workers 
 python3 source/export/finish.py ../renders/qa/picture-mix.mp4 ../renders/nami-demo-polished.mp4
 ```
 
-The finishing step measures the actual rendered mix, applies one master gain, preserves the video stream and adds the timed captions. To preview changes in Studio, run `node node_modules/hyperframes/bin/hyperframes.mjs preview --port 5174 --no-open` from this directory, then open <http://127.0.0.1:5174>.
+The finishing step measures the actual rendered mix, performs two-pass loudness normalization, preserves the video stream and adds the timed captions. To preview changes in Studio, run `node node_modules/hyperframes/bin/hyperframes.mjs preview --port 5174 --no-open` from this directory, then open <http://127.0.0.1:5174>.
 
 ## Visual credits
 

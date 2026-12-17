@@ -1,50 +1,44 @@
 {
-  "policy": "Condensed adaptation of the founder’s real Nami sessions. The approved narration and its two revisions are in voice/script.txt.",
+  "policy": "Illustrative demo adaptation requested by the founder on 2026-12-17. The AI-project setup derives from the previous demo. The reflection and teaching branch are imagined, not a verbatim transcript of a live Nami session. The pasted Hugging Face course link is an illustrative resource.",
   "dialogue": [
     {
       "scene": 2,
-      "assistant": "Try a small experiment with an AI model.",
+      "assistant": "Try a side project training a small AI model.",
       "user": "Could we use this beginner walkthrough?",
-      "source": [
-        "map revision 2",
-        "message 45"
-      ]
+      "resource": "https://huggingface.co/learn/llm-course"
     },
     {
       "scene": 3,
-      "assistant": "Let’s use it for one small training experiment.",
-      "project": "Compare the model before and after training.",
-      "source": [
-        55
-      ]
+      "assistant": "Sure, I’ll tweak the project.",
+      "learningQuestion": "Do you enjoy the work of training an AI model?"
     },
     {
       "scene": 4,
-      "user": "I’ve finished the walkthrough.",
-      "source": [
-        56
+      "during": [
+        {
+          "user": "What should I compare?"
+        },
+        {
+          "assistant": "Try the same prompt before and after training."
+        }
+      ],
+      "after": [
+        {
+          "user": "Finished. Training the model wasn’t that interesting."
+        },
+        {
+          "assistant": "Was there anything you did enjoy?"
+        },
+        {
+          "user": "Explaining how it worked to a friend."
+        }
       ]
     },
     {
       "scene": 5,
-      "user": "I enjoyed understanding it. Training it was underwhelming.",
-      "assistant": "That doesn’t rule out research.",
-      "source": [
-        58,
-        59,
-        67
-      ]
-    },
-    {
-      "scene": 6,
-      "user": "I’m more excited about building my app.",
-      "assistant": "Focus there. Keep research open.",
-      "source": [
-        60,
-        61,
-        66,
-        67
-      ]
+      "assistant": "Would you like to explore teaching instead?",
+      "user": "Yeah, I’d try that.",
+      "nextProject": "Make a five-minute AI lesson for a friend."
     }
   ]
 }

@@ -1,14 +1,11 @@
 # Narration
 
-The seven scene takes use **Emma** (`bf_emma`), a synthetic British English voice from Kokoro v1.0. The score and effects can be mixed against `assets/audio/narration/voice.wav`, a 60-second, mono, 24 kHz, 24-bit PCM stem. Each individual take is in the same folder. Its absolute timeline placement is recorded as `takeStart` in [timing.json](timing.json).
+The current film uses six recordings of the founder reading the revised demo script. The recordings were made locally on 2026-12-17. Raw recordings remain outside the repository in `/Users/elena/andres/Andres/Nami-voiceover/`; the processed scene takes are `assets/audio/narration/human-scene-*.wav`.
 
-The [approved narration](script.txt) includes “chasing” in the opening and the selected “With Nami you get a personalized companion…” line in scene six. The name was voiced as /ˈnɑːmiː/. Sentence punctuation and the pause at the final contrast were adjusted for delivery. Speech was synthesized in complete scene-length takes using the listed model speeds.
+`assets/audio/narration/voice.wav` is the assembled 66.933-second, mono, 48 kHz PCM narration stem. The take positions and selected words are in [timing.json](timing.json). Each take has a 70 Hz high-pass filter, loudness normalization and short edge fades. The speaker’s delivery is preserved without changing its speed or pitch.
 
-The [selectable captions](captions.srt) use the approved spelling and actual synthesis timings. Each cue begins at the corresponding phrase’s first phoneme. Their line breaks can be edited independently from the picture. The project keeps the session adaptation credit off screen.
+[script.txt](script.txt) reflects the spoken delivery, including the additional “actually” in the reflection and closing. [captions.srt](captions.srt) uses locally generated Whisper small.en word timings. Capitalization of Nami and the transcription of “adapted” were corrected against the intended script. Captions are selectable and off by default in the MP4.
 
-## Source and verification
+The recorder, selected-take manifest, raw files and transcription remain in the local recording directory. `source/export/recorded-voice.py` documents the one-time assembly and scene retiming from those recordings. To repeat that preparation, start from unretimed scene templates; the checked-in project is already prepared and can render directly.
 
-- Kokoro-ONNX 0.6.1 and ONNX Runtime 1.32.0 ran locally in an isolated Python 3.12 environment. The model weights are Apache 2.0 and the inference wrapper is MIT. The packaged film uses the generated narration. [Model card](https://huggingface.co/hexgrad/Kokoro-82M) · [Inference project and licenses](https://github.com/thewh1teagle/kokoro-onnx#license).
-- The ONNX v1.0 weights and voices were retrieved via the configured company dependency mirror. Both matched the checksums pinned in HyperFrames 0.10.2. The local timing pass exposed the model’s own rounded token durations as a second graph output. [Upstream model files](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0).
-- The unprompted offline Whisper small transcription recovered every spoken word in all seven takes after punctuation, case and British/American orthography were normalized. Each take is present sample-for-sample in its window. The final word ends inside the last window.
-- FFmpeg measured the voice stem at −20.0 LUFS integrated and −2.1 dBTP. Master SHA-256 `37a9ff78925b9bdf4eb91ddfe3347e59944c6924f5598cdeb38d3a097e20c63c`.
+The synthetic reference takes from the previous edit were removed during cleanup. They remain available in Git history.
