@@ -110,9 +110,9 @@ export async function retrieveConversation(input: {
   for (const [id,item] of items) {
     const candidate = providerInternalContextMarker(item);
     if (!candidate) continue;
-    internalIds.add(id);
     if (markers.has(candidate.marker)) foundMarkers.add(candidate.marker);
-    else report.gaps.push({source:alias('item',id),reason:'unclassified-internal-context'});
+    else if (!internalIds.has(id)) report.gaps.push({source:alias('item',id),reason:'unclassified-internal-context'});
+    internalIds.add(id);
   }
   if ([...markers].some(marker=>!foundMarkers.has(marker))) report.gaps.push({source:participantKey,reason:'internal-context-unresolved'});
   report.excludedInternalItems = [...items.keys()].filter(id=>internalIds.has(id)).length;

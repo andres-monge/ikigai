@@ -22,7 +22,7 @@ No existing Method Playwright file is assumed: `tests/explore.spec.ts` does not 
 
 These rows add a compact actual deployed integration proof to deterministic and accepted historical coverage. They remain pending until performed on a specifically approved target/configuration/write scope. Use the designated QA account; preserve its history and choose the smallest additive action from its real checkpoint. Do not restart Foundation just to replay accepted founder coverage.
 
-Route browser work through the guide's tool boundary: approved local origins use bundled Browser Use; external rendering uses agent-browser CLI. Human-rendered proof needs explicit acceptance and exact deployment/URL attribution; it never substitutes for HTTP410/no-store checks. For a bounded change that leaves auth/Method unchanged, explicit coordinator acceptance may retain dated auth/QA coverage while fresh target/boundary checks run. Record unavailable returning-session proof as inherited/blocked, never a fresh pass; new failure evidence reopens the relevant gate.
+Follow the guide's [browser and QA session](nami-verification.md#browser-and-qa-session) and [deployed access](nami-verification.md#deployed-access) requirements for rendering, sign-in, human proof and explicitly accepted inherited coverage. Human-rendered proof never substitutes for fresh retired-route HTTP410/no-store checks.
 
 | Scenario | Action → observable proof | Refresh when |
 |---|---|---|
@@ -75,6 +75,19 @@ The [active revamp authority](../plans/2026-08-14-claude-feat-revelio-revamp-pla
 | Accepted founder U7 | Accepted 2026-10-30 at the linked founder record. Do not reopen personal-session acceptance for this kit; fresh final-candidate and deployed evidence are separate. |
 | Branding/public origin/share assets | [Rename checklist](nami-rename-release.md) and [public-entry receipt](../evidence/nami-public-entry/verification.md), current focused tests/build plus actual deployed public entry. Local historical receipts do not prove current remote health. |
 | Reporting/private output | Existing reporting suites, explicit target/cohort/participant selection, partial-history truth and enforced `.context/early-access/` registration. Confirm QA excluded from any participant report used as release evidence. |
+
+## Local recruitment tooling
+
+Before changes, snapshot installed skills/automation and hash the active state and review/publication records. Validate an existing pack with read-only `engagement_queue.py validate`; do not write a derived index or republish people. Label injected outages separately from real provider failures. Account readiness alone does not prove a successful thread or complete interval, and an unlocked-session Keychain pass does not prove locked-screen execution; record deferred checks as pending.
+
+| Change / claim | Required proof |
+|---|---|
+| Provider retry/fallback, parsing or receipt validation | Monitoring and prioritization Python suites with live networking blocked; transient retry and first-failure receipts; auth/quota stop; malformed200, deletion precedence, paired Redlisten hashes, actual OP parent/author proof and publication integration. |
+| Checkpointed source recovery | Resume isolated copies of the current native state/index, with the same timestamp boundaries and distinct provider cursors. Exercise complete/partial recovery, replay/deduplication and missing bodies; preserve historical gaps. Never reset active state for a test. |
+| Credentials or scheduled execution | Noninteractive shared-resolver proof with provider/1Password environment overrides absent, deliberate actual read-only provider requests, exact automation readback. Test actual screen lock only with the owner's participation; otherwise leave pending. No runtime 1Password prompt, plaintext credential files, purchases or global lock-policy changes. |
+| Existing-state preservation | Before/after hashes for checkpoints, reviews, existing packs and suppression/publication records. Validate the existing pack without writes; fixture publication may use fictional people only. Live acquisition tests do not authorize a new founder pack or outreach. |
+
+These are local recruitment checks. They do not establish app, database, OAuth or deployed release readiness; unchanged application suites and rendered product journeys are outside this scenario.
 
 ## Prove the guide itself
 

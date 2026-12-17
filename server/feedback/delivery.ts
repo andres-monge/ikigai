@@ -1,7 +1,7 @@
 import { safeReplyEmail, type FeedbackResponse } from '../../shared/feedback.js';
 import { notificationStatus, type FeedbackRecord, type FeedbackStorage } from './storage.js';
 
-export const FEEDBACK_RECIPIENT = 'andresmongeliano@gmail.com';
+export const FEEDBACK_RECIPIENT = 'andres.monge.liano@gmail.com';
 type DeliveryStorage = Pick<FeedbackStorage, 'claim' | 'settle' | 'unavailable' | 'get'>;
 export async function notifyFeedback(row: FeedbackRecord, storage: DeliveryStorage, options: {
   apiKey: string;

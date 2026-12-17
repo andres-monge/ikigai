@@ -12,6 +12,8 @@ The instruction directory contains `base.txt` and `skills/` with the same bundle
 
 Review `comparison.md` alongside `result.json`, `provider-requests.json`, `seeded-items.json`, `final-map.json`, and the frozen instructions. Prefix content/order must survive seeding exactly. A separate read-only source check verifies the live map/history/turns and original provider items; the harness's transport restriction alone does not prove source equality.
 
+For project presentation reviews, evaluate the completed Chat composition: the application attaches the saved project brief before assistant prose through `attachProjectBriefs` and `ChatProjectBrief`. A short support reply can accompany a complete visible brief; requiring the three sections again in prose would reward duplication. Verify the completed turn/message binding through the production attachment function and components before treating canonical fields as displayed. A partial `result.json` without completed delivery/continuation is not evidence of a visible completed brief. Keep delivery failures separate from semantic quality scores, and retain failed provider attempts inside eventually completed jobs when reporting reliability.
+
 This tests agent behavior at the selected checkpoint. It excludes browser/auth, database transactions and concurrent lease handling, latency, inaccessible hidden reasoning, and unrecoverable historical request settings. Current application model/settings do not establish exact historical reproduction. Founder review of the first working case gates instruction experiments, voice/path combinations, synthetic cases and an interface.
 
 Focused verification:

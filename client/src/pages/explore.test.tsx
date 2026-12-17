@@ -248,7 +248,7 @@ describe('Explore U6 conversation-first workspace', () => {
     fireEvent.change(screen.getByLabelText('Your feedback'), { target: { value: 'A fictional Map suggestion' } });
     fireEvent.click(screen.getByRole('button', { name: 'Send', exact: true }));
     await screen.findByText('Feedback saved. Thank you.');
-    fireEvent.click(screen.getByRole('button', { name: 'Close', exact: true }));
+    expect(screen.queryByRole('dialog')).toBeNull();
     expect(screen.getByRole('tab', { name: 'Your Map' }).getAttribute('aria-selected')).toBe('true');
     fireEvent.click(screen.getByRole('tab', { name: 'Chat' }));
     expect((screen.getByRole('textbox', { name: 'Message Nami' }) as HTMLTextAreaElement).value).toBe('Keep my unsent thought');

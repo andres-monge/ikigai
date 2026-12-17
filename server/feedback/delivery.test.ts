@@ -15,7 +15,7 @@ describe('feedback email boundary', () => {
     expect(await notifyFeedback(row, storage, { apiKey: 'synthetic', from: 'feedback@example.test', fetch })).toBe('accepted');
     const [url, request] = fetch.mock.calls[0];
     expect(url).toBe('https://api.resend.com/emails');
-    expect(JSON.parse(request.body)).toEqual({ from: 'feedback@example.test', to: 'andresmongeliano@gmail.com', reply_to: 'fixture@example.test', subject: 'Nami feedback', text: expect.stringContaining(row.text) });
+    expect(JSON.parse(request.body)).toEqual({ from: 'feedback@example.test', to: 'andres.monge.liano@gmail.com', reply_to: 'fixture@example.test', subject: 'Nami feedback', text: expect.stringContaining(row.text) });
     expect(request.headers['Idempotency-Key']).toBe(`nami-feedback/${row.id}`);
     expect(storage.settle).toHaveBeenCalledWith(row.id, 'claim', 'accepted', 'provider-123');
   });
